@@ -1,0 +1,928 @@
+country,industry,ticker,company_name,sector,yfinance_industry,csv_file,date_start,date_end,rows,source
+australia,Other Financial,AFG.AX,Australian Finance Group Limited,Financial Services,Mortgage Finance,australia/AFG_AX.csv,2015-05-22,2026-06-30,2812,original
+australia,Other Financial,AFI.AX,Australian Foundation Investment Company Limited,Financial Services,Asset Management,australia/AFI_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Bank,ANZ.AX,ANZ Group Holdings Limited,Financial Services,Banks - Diversified,australia/ANZ_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Other Financial,ARG.AX,Argo Investments Limited,Financial Services,Asset Management,australia/ARG_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Other Financial,ASX.AX,ASX Limited,Financial Services,Financial Data & Stock Exchanges,australia/ASX_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Insurance,AUB.AX,AUB Group Limited,Financial Services,Insurance Brokers,australia/AUB_AX.csv,2005-11-15,2026-06-30,5214,original
+australia,Bank,BEN.AX,Bendigo and Adelaide Bank Limited,Financial Services,Banks - Regional,australia/BEN_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Bank,BOQ.AX,Bank of Queensland Limited,Financial Services,Banks - Regional,australia/BOQ_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Bank,CBA.AX,Commonwealth Bank of Australia,Financial Services,Banks - Diversified,australia/CBA_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Other Financial,CCP.AX,Credit Corp Group Limited,Financial Services,Credit Services,australia/CCP_AX.csv,2000-09-04,2026-06-30,6564,original
+australia,Insurance,CGF.AX,Challenger Limited,Financial Services,Insurance - Life,australia/CGF_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Other Financial,CPU.AX,Computershare Limited,Financial Services,Capital Markets,australia/CPU_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Insurance,CVW.AX,ClearView Wealth Limited,Financial Services,Insurance - Life,australia/CVW_AX.csv,2003-12-10,2026-06-30,5712,audit
+australia,Other Financial,GQG.AX,GQG Partners Inc.,Financial Services,Asset Management,australia/GQG_AX.csv,2021-10-26,2026-06-30,1181,original
+australia,Insurance,HLI.AX,Helia Group Limited,Financial Services,Insurance - Specialty,australia/HLI_AX.csv,2014-05-20,2026-06-30,3068,original
+australia,Other Financial,HUB.AX,HUB24 Limited,Financial Services,Capital Markets,australia/HUB_AX.csv,2007-07-05,2026-06-30,4803,original
+australia,Insurance,IAG.AX,Insurance Australia Group Limited,Financial Services,Insurance - Property & Casualty,australia/IAG_AX.csv,2000-08-07,2026-06-30,6584,original
+australia,Other Financial,MFG.AX,Magellan Financial Group Limited,Financial Services,Asset Management,australia/MFG_AX.csv,2004-06-30,2026-06-30,5567,original
+australia,Insurance,MPL.AX,Medibank Private Limited,Financial Services,Insurance - Specialty,australia/MPL_AX.csv,2014-11-25,2026-06-30,2934,original
+australia,Other Financial,MQG.AX,Macquarie Group Limited,Financial Services,Capital Markets,australia/MQG_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Bank,MYS.AX,MyState Limited,Financial Services,Banks - Regional,australia/MYS_AX.csv,2009-09-17,2026-06-30,4227,audit
+australia,Bank,NAB.AX,National Australia Bank Limited,Financial Services,Banks - Diversified,australia/NAB_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Insurance,NHF.AX,nib holdings limited,Financial Services,Insurance - Specialty,australia/NHF_AX.csv,2007-11-05,2026-06-30,4716,original
+australia,Insurance,NOL.AX,NobleOak Life Limited,Financial Services,Insurance - Life,australia/NOL_AX.csv,2021-07-22,2026-06-30,1249,audit
+australia,Non-Financial,NWL.AX,Netwealth Group Limited,Technology,Software - Application,australia/NWL_AX.csv,2017-11-20,2026-06-30,2177,original
+australia,Insurance,QBE.AX,QBE Insurance Group Limited,Financial Services,Insurance - Property & Casualty,australia/QBE_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Insurance,SDF.AX,Steadfast Group Limited,Financial Services,Insurance Brokers,australia/SDF_AX.csv,2013-08-02,2026-06-30,3268,original
+australia,Other Financial,SOL.AX,WHSP Holdings Limited,Financial Services,Capital Markets,australia/SOL_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Insurance,SUN.AX,Suncorp Group Limited,Financial Services,Insurance - Property & Casualty,australia/SUN_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Other Financial,WAM.AX,WAM Capital Limited,Financial Services,Asset Management,australia/WAM_AX.csv,2000-01-03,2026-06-30,6739,original
+australia,Bank,WBC.AX,Westpac Banking Corporation,Financial Services,Banks - Diversified,australia/WBC_AX.csv,2000-01-03,2026-06-30,6739,original
+austria,Bank,ADKO.VI,Addiko Bank AG,,,austria/ADKO_VI.csv,2019-07-11,2026-06-28,1765,audit
+austria,Bank,BG.VI,BAWAG Group AG,,,austria/BG_VI.csv,2017-10-24,2026-06-29,2189,audit
+austria,Bank,BKS.VI,BKS Bank AG,Financial Services,Banks - Regional,austria/BKS_VI.csv,2000-01-03,2026-06-29,6696,original
+austria,Bank,BTS.VI,Bank fuer Tirol und Vorarlberg,,,austria/BTS_VI.csv,2000-01-04,2026-06-28,6695,audit
+austria,Bank,EBS.VI,Erste Group Bank AG,Financial Services,Banks - Regional,austria/EBS_VI.csv,2000-01-03,2026-06-30,6698,original
+austria,Bank,OBS.VI,Oberbank AG,Financial Services,Banks - Regional,austria/OBS_VI.csv,2000-01-03,2026-06-29,6697,original
+austria,Bank,RBI.VI,Raiffeisen Bank International AG,Financial Services,Banks - Regional,austria/RBI_VI.csv,2005-04-25,2026-06-30,5313,original
+austria,Insurance,UQA.VI,UNIQA Insurance Group AG,Financial Services,Insurance - Diversified,austria/UQA_VI.csv,2000-01-03,2026-06-30,6698,original
+austria,Insurance,VIG.VI,Vienna Insurance Group AG,Financial Services,Insurance - Diversified,austria/VIG_VI.csv,2000-01-03,2026-06-30,6698,original
+belgium,Insurance,AGS.BR,ageas SA/NV,Financial Services,Insurance - Diversified,belgium/AGS_BR.csv,2001-06-18,2026-06-30,6428,recovered
+belgium,Other Financial,GBLB.BR,Groupe Bruxelles Lambert SA,Financial Services,Asset Management,belgium/GBLB_BR.csv,2001-04-27,2026-06-30,6464,recovered
+belgium,Bank,KBC.BR,KBC Group NV,Financial Services,Banks - Regional,belgium/KBC_BR.csv,2000-01-04,2026-06-30,6807,recovered
+belgium,Other Financial,SOF.BR,Sofina Société Anonyme,Financial Services,Asset Management,belgium/SOF_BR.csv,2000-01-04,2026-06-30,6807,original
+belgium,Non-Financial,TUB.BR,Financière de Tubize SA,Healthcare,Biotechnology,belgium/TUB_BR.csv,2000-01-04,2026-06-30,6807,original
+brazil,Bank,ABCB4.SA,Banco ABC Brasil S.A.,,,brazil/ABCB4_SA.csv,2007-09-26,2026-06-29,4654,audit
+brazil,Other Financial,B3SA3.SA,"B3 S.A. - Brasil, Bolsa, Balcão",Financial Services,Financial Data & Stock Exchanges,brazil/B3SA3_SA.csv,2007-10-26,2026-06-29,4631,original
+brazil,Bank,BBAS3.SA,Banco do Brasil S.A.,Financial Services,Banks - Regional,brazil/BBAS3_SA.csv,2000-01-03,2026-06-29,6648,original
+brazil,Bank,BBDC3.SA,Banco Bradesco S.A.,Financial Services,Banks - Regional,brazil/BBDC3_SA.csv,2000-01-03,2026-06-29,6648,recovered
+brazil,Insurance,BBSE3.SA,BB Seguridade Participações S.A.,Financial Services,Insurance - Diversified,brazil/BBSE3_SA.csv,2013-04-29,2026-06-29,3275,original
+brazil,Bank,BEES3.SA,Banestes S.A. - Banco do Estado do Espirito Santo,,,brazil/BEES3_SA.csv,2000-01-03,2026-06-29,6648,audit
+brazil,Bank,BGIP4.SA,Banco do Estado de Sergipe S.A. - BANESE,,,brazil/BGIP4_SA.csv,2008-01-02,2026-06-29,4592,audit
+brazil,Bank,BMEB3.SA,Banco Mercantil do Brasil S.A.,Financial Services,Banks - Regional,brazil/BMEB3_SA.csv,2000-07-17,2026-06-29,6508,original
+brazil,Bank,BMGB4.SA,Banco BMG S.A.,,,brazil/BMGB4_SA.csv,2019-11-29,2026-06-29,1635,audit
+brazil,Bank,BNBR3.SA,Banco do Nordeste do Brasil S.A.,,,brazil/BNBR3_SA.csv,2000-01-04,2026-06-29,6647,audit
+brazil,Other Financial,BPAC11.SA,Banco BTG Pactual S.A.,Financial Services,Capital Markets,brazil/BPAC11_SA.csv,2017-02-24,2026-06-29,2325,original
+brazil,Bank,BRSR3.SA,Banco do Estado do Rio Grande do Sul S.A.,Financial Services,Banks - Regional,brazil/BRSR3_SA.csv,2000-01-03,2026-06-29,6648,original
+brazil,Non-Financial,CSUD3.SA,CSU Digital S.A.,Technology,Software - Infrastructure,brazil/CSUD3_SA.csv,2003-09-15,2026-06-29,5683,original
+brazil,Insurance,IRBR3.SA,IRB-Brasil Resseguros S.A.,Financial Services,Insurance - Reinsurance,brazil/IRBR3_SA.csv,2017-07-31,2026-06-29,2219,original
+brazil,Bank,ITUB3.SA,Itaú Unibanco Holding S.A.,Financial Services,Banks - Regional,brazil/ITUB3_SA.csv,2000-01-03,2026-06-29,6648,original
+brazil,Insurance,PSSA3.SA,Porto Seguro S.A.,Financial Services,Insurance - Diversified,brazil/PSSA3_SA.csv,2004-11-22,2026-06-29,5374,original
+brazil,Bank,SANB11.SA,Banco Santander (Brasil) S.A.,Financial Services,Banks - Regional,brazil/SANB11_SA.csv,2009-10-07,2026-06-29,4152,original
+canada,Other Financial,AGF-B.TO,AGF Management Limited,Financial Services,Asset Management,canada/AGF_B_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Other Financial,BAM.TO,Brookfield Asset Management Ltd.,Financial Services,Asset Management,canada/BAM_TO.csv,2022-12-01,2026-06-29,897,original
+canada,Bank,BMO.TO,Bank of Montreal,Financial Services,Banks - Diversified,canada/BMO_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Other Financial,BN.TO,Brookfield Corporation,Financial Services,Asset Management,canada/BN_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Bank,BNS.TO,The Bank of Nova Scotia,Financial Services,Banks - Diversified,canada/BNS_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Bank,CM.TO,Canadian Imperial Bank of Commerce,Financial Services,Banks - Diversified,canada/CM_TO.csv,2000-01-04,2026-06-29,6655,original
+canada,Insurance,DFY.TO,Definity Financial Corporation,Financial Services,Insurance - Property & Casualty,canada/DFY_TO.csv,2021-11-18,2026-06-29,1157,original
+canada,Non-Financial,EFN.TO,Element Fleet Management Corp.,Industrials,Rental & Leasing Services,canada/EFN_TO.csv,2011-12-16,2026-06-29,3646,original
+canada,Bank,EQB.TO,EQB Inc.,Financial Services,Banks - Regional,canada/EQB_TO.csv,2004-05-07,2026-06-29,5559,audit
+canada,Insurance,FFH.TO,Fairfax Financial Holdings Limited,Financial Services,Insurance - Life,canada/FFH_TO.csv,2000-01-04,2026-06-29,6654,audit
+canada,Other Financial,FSZ.TO,Fiera Capital Corporation,Financial Services,Asset Management,canada/FSZ_TO.csv,2004-05-07,2026-06-29,5559,original
+canada,Insurance,GWO.TO,Great-West Lifeco Inc.,Financial Services,Insurance - Life,canada/GWO_TO.csv,2002-07-08,2026-06-29,6022,original
+canada,Insurance,IAG.TO,iA Financial Corporation Inc.,Financial Services,Insurance - Life,canada/IAG_TO.csv,2000-02-10,2026-06-29,6627,audit
+canada,Non-Financial,IAU.TO,i-80 Gold Corp.,Basic Materials,Gold,canada/IAU_TO.csv,2021-04-13,2026-06-29,1309,original
+canada,Insurance,IFC.TO,Intact Financial Corporation,Financial Services,Insurance - Property & Casualty,canada/IFC_TO.csv,2004-12-10,2026-06-29,5409,original
+canada,Other Financial,IGM.TO,IGM Financial Inc.,Financial Services,Asset Management,canada/IGM_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Bank,LB.TO,Laurentian Bank of Canada,Financial Services,Banks - Regional,canada/LB_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Insurance,MFC.TO,Manulife Financial Corporation,Financial Services,Insurance - Life,canada/MFC_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Bank,NA.TO,National Bank of Canada,Financial Services,Banks - Diversified,canada/NA_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Other Financial,ONEX.TO,Onex Corporation,Financial Services,Asset Management,canada/ONEX_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Insurance,POW.TO,Power Corporation of Canada,Financial Services,Insurance - Life,canada/POW_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Bank,RY.TO,Royal Bank of Canada,Financial Services,Banks - Diversified,canada/RY_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Insurance,SLF.TO,Sun Life Financial Inc.,Financial Services,Insurance - Diversified,canada/SLF_TO.csv,2000-03-23,2026-06-29,6597,original
+canada,Bank,TD.TO,The Toronto-Dominion Bank,Financial Services,Banks - Diversified,canada/TD_TO.csv,2000-01-04,2026-06-29,6654,original
+canada,Insurance,TSU.TO,Trisura Group Ltd.,Financial Services,Insurance - Specialty,canada/TSU_TO.csv,2017-10-03,2026-06-29,2193,audit
+canada,Other Financial,X.TO,TMX Group Limited,Financial Services,Financial Data & Stock Exchanges,canada/X_TO.csv,2003-10-01,2026-06-29,5711,original
+china,Bank,000001.SZ,"Ping An Bank Co., Ltd.",Financial Services,Banks - Regional,china/000001_SZ.csv,2000-01-03,2026-06-30,6541,original
+china,Bank,001227.SZ,"Bank of Lanzhou Co., Ltd.",Financial Services,Banks - Regional,china/001227_SZ.csv,2022-01-17,2026-06-30,1076,audit
+china,Bank,002142.SZ,"Bank of Ningbo Co., Ltd.",Financial Services,Banks - Regional,china/002142_SZ.csv,2007-07-19,2026-06-30,4603,original
+china,Other Financial,002736.SZ,"Guosen Securities Co., Ltd.",Financial Services,Financial Conglomerates,china/002736_SZ.csv,2014-12-29,2026-06-30,2791,original
+china,Bank,002807.SZ,"Jiangsu Jiangyin Rural Commercial Bank Co.,LTD.",Financial Services,Banks - Regional,china/002807_SZ.csv,2016-09-02,2026-06-30,2379,audit
+china,Bank,002839.SZ,"Jiangsu Zhangjiagang Rural Commercial Bank Co., Ltd",Financial Services,Banks - Regional,china/002839_SZ.csv,2017-02-03,2026-06-30,2282,audit
+china,Bank,002936.SZ,"Bank of Zhengzhou Co., Ltd.",Financial Services,Banks - Regional,china/002936_SZ.csv,2018-09-19,2026-06-30,1880,audit
+china,Bank,002948.SZ,"Bank of Qingdao Co., Ltd.",Financial Services,Banks - Regional,china/002948_SZ.csv,2019-01-16,2026-06-30,1803,audit
+china,Bank,002958.SZ,"Qingdao Rural Commercial Bank Co., Ltd.",Financial Services,Banks - Regional,china/002958_SZ.csv,2019-03-26,2026-06-30,1759,audit
+china,Bank,002966.SZ,"Bank of Suzhou Co., Ltd.",Financial Services,Banks - Regional,china/002966_SZ.csv,2019-08-02,2026-06-30,1673,audit
+china,Bank,600000.SS,"Shanghai Pudong Development Bank Co., Ltd.",Financial Services,Banks - Regional,china/600000_SS.csv,2000-01-03,2026-06-30,6541,original
+china,Bank,600015.SS,"Hua Xia Bank Co., Limited",Financial Services,Banks - Regional,china/600015_SS.csv,2003-09-12,2026-06-30,5577,original
+china,Bank,600016.SS,"China Minsheng Banking Corp., Ltd.",Financial Services,Banks - Regional,china/600016_SS.csv,2000-12-19,2026-06-30,6290,original
+china,Other Financial,600030.SS,CITIC Securities Company Limited,Financial Services,Capital Markets,china/600030_SS.csv,2003-01-06,2026-06-30,5756,original
+china,Bank,600036.SS,"China Merchants Bank Co., Ltd.",Financial Services,Banks - Regional,china/600036_SS.csv,2002-04-09,2026-06-30,5950,original
+china,Other Financial,600643.SS,"Shanghai Aj Group Co.,Ltd",Financial Services,Asset Management,china/600643_SS.csv,2000-01-03,2026-06-30,6541,original
+china,Other Financial,600816.SS,"J-Yuan Trust Co., Ltd.",Financial Services,Asset Management,china/600816_SS.csv,2000-01-03,2026-06-30,6541,original
+china,Bank,600908.SS,"Wuxi Rural Commercial Bank Co.,Ltd",Financial Services,Banks - Regional,china/600908_SS.csv,2016-09-26,2026-06-30,2365,audit
+china,Bank,600919.SS,"Bank of Jiangsu Co., Ltd.",Financial Services,Banks - Regional,china/600919_SS.csv,2016-08-02,2026-06-30,2402,audit
+china,Bank,600926.SS,"Bank of Hangzhou Co., Ltd.",Financial Services,Banks - Regional,china/600926_SS.csv,2016-10-27,2026-06-30,2347,audit
+china,Bank,600928.SS,"Bank of Xi'an Co.,Ltd.",Financial Services,Banks - Regional,china/600928_SS.csv,2019-03-11,2026-06-30,1770,audit
+china,Other Financial,600999.SS,"China Merchants Securities Co., Ltd.",Financial Services,Capital Markets,china/600999_SS.csv,2009-11-17,2026-06-30,4034,original
+china,Bank,601009.SS,"Bank of Nanjing Co., Ltd.",Financial Services,Banks - Regional,china/601009_SS.csv,2007-07-19,2026-06-30,4603,original
+china,Bank,601077.SS,"Chongqing Rural Commercial Bank Co., Ltd.",Financial Services,Banks - Regional,china/601077_SS.csv,2019-10-29,2026-06-30,1617,audit
+china,Bank,601128.SS,"Jiangsu Changshu Rural Commercial Bank Co., Ltd.",Financial Services,Banks - Regional,china/601128_SS.csv,2016-10-10,2026-06-30,2360,audit
+china,Bank,601166.SS,"Industrial Bank Co., Ltd.",Financial Services,Banks - Regional,china/601166_SS.csv,2007-02-05,2026-06-30,4713,original
+china,Bank,601169.SS,"Bank of Beijing Co., Ltd.",Financial Services,Banks - Regional,china/601169_SS.csv,2007-09-19,2026-06-30,4559,original
+china,Bank,601187.SS,"Xiamen Bank Co., Ltd.",Financial Services,Banks - Regional,china/601187_SS.csv,2020-10-27,2026-06-30,1376,audit
+china,Other Financial,601211.SS,"Guotai Haitong Securities Co., Ltd.",Financial Services,Capital Markets,china/601211_SS.csv,2015-06-26,2026-06-30,2672,original
+china,Bank,601229.SS,"Bank of Shanghai Co., Ltd.",Financial Services,Banks - Regional,china/601229_SS.csv,2016-11-16,2026-06-30,2333,audit
+china,Bank,601288.SS,Agricultural Bank of China Limited,Financial Services,Banks - Diversified,china/601288_SS.csv,2010-07-15,2026-06-30,3872,original
+china,Insurance,601318.SS,"Ping An Insurance (Group) Company of China, Ltd.",Financial Services,Insurance - Life,china/601318_SS.csv,2007-03-01,2026-06-30,4700,original
+china,Insurance,601319.SS,The People's Insurance Company (Group) of China Limited,Financial Services,Insurance - Property & Casualty,china/601319_SS.csv,2018-11-23,2026-06-30,1839,audit
+china,Bank,601328.SS,"Bank of Communications Co., Ltd.",Financial Services,Banks - Diversified,china/601328_SS.csv,2007-05-15,2026-06-30,4650,original
+china,Insurance,601336.SS,New China Life Insurance Company Ltd.,Financial Services,Insurance - Life,china/601336_SS.csv,2011-12-16,2026-06-30,3525,original
+china,Other Financial,601377.SS,"Industrial Securities Co.,Ltd.",Financial Services,Capital Markets,china/601377_SS.csv,2010-10-13,2026-06-30,3816,original
+china,Bank,601398.SS,Industrial and Commercial Bank of China Limited,Financial Services,Banks - Diversified,china/601398_SS.csv,2006-10-27,2026-06-30,4781,original
+china,Bank,601528.SS,"Zhejiang Shaoxing RuiFeng Rural Commercial Bank Co.,Ltd",Financial Services,Banks - Regional,china/601528_SS.csv,2021-06-25,2026-06-30,1214,audit
+china,Bank,601577.SS,"Bank of Changsha Co., Ltd.",Financial Services,Banks - Regional,china/601577_SS.csv,2018-09-27,2026-06-30,1875,audit
+china,Insurance,601601.SS,"China Pacific Insurance (Group) Co., Ltd.",Financial Services,Insurance - Life,china/601601_SS.csv,2007-12-25,2026-06-30,4495,original
+china,Insurance,601628.SS,China Life Insurance Company Limited,Financial Services,Insurance - Life,china/601628_SS.csv,2007-01-09,2026-06-30,4732,original
+china,Bank,601658.SS,"Postal Savings Bank of China Co., Ltd.",Financial Services,Banks - Regional,china/601658_SS.csv,2019-12-10,2026-06-30,1587,audit
+china,Bank,601665.SS,"Qilu Bank Co., Ltd.",Financial Services,Banks - Regional,china/601665_SS.csv,2021-06-18,2026-06-30,1219,audit
+china,Other Financial,601688.SS,"Huatai Securities Co., Ltd.",Financial Services,Capital Markets,china/601688_SS.csv,2010-02-26,2026-06-30,3967,original
+china,Other Financial,601788.SS,Everbright Securities Company Limited,Financial Services,Capital Markets,china/601788_SS.csv,2009-08-18,2026-06-30,4093,original
+china,Bank,601818.SS,China Everbright Bank Company Limited,Financial Services,Banks - Regional,china/601818_SS.csv,2010-08-18,2026-06-30,3848,original
+china,Bank,601825.SS,"Shanghai Rural Commercial Bank Co., Ltd.",Financial Services,Banks - Regional,china/601825_SS.csv,2021-08-19,2026-06-30,1175,audit
+china,Bank,601838.SS,"Bank of Chengdu Co., Ltd.",Financial Services,Banks - Regional,china/601838_SS.csv,2018-01-31,2026-06-30,2035,audit
+china,Bank,601860.SS,"Jiangsu Zijin Rural Commercial Bank Co.,Ltd",Financial Services,Banks - Regional,china/601860_SS.csv,2019-01-10,2026-06-30,1807,audit
+china,Bank,601916.SS,"China Zheshang Bank Co., Ltd",Financial Services,Banks - Regional,china/601916_SS.csv,2019-11-26,2026-06-30,1597,audit
+china,Bank,601939.SS,China Construction Bank Corporation,Financial Services,Banks - Diversified,china/601939_SS.csv,2007-09-25,2026-06-30,4555,original
+china,Bank,601963.SS,"Bank of Chongqing Co., Ltd.",Financial Services,Banks - Regional,china/601963_SS.csv,2021-02-05,2026-06-30,1304,audit
+china,Bank,601988.SS,Bank of China Limited,Financial Services,Banks - Diversified,china/601988_SS.csv,2006-07-05,2026-06-30,4858,original
+china,Bank,601997.SS,"Bank of Guiyang Co.,Ltd.",Financial Services,Banks - Regional,china/601997_SS.csv,2016-08-17,2026-06-30,2391,audit
+china,Bank,601998.SS,China CITIC Bank Corporation Limited,Financial Services,Banks - Regional,china/601998_SS.csv,2007-04-27,2026-06-30,4659,original
+china,Bank,603323.SS,"Jiangsu Suzhou Rural Commercial Bank Co., Ltd",Financial Services,Banks - Regional,china/603323_SS.csv,2016-11-30,2026-06-30,2323,audit
+denmark,Insurance,ALMB.CO,Alm. Brand A/S,Financial Services,Insurance - Diversified,denmark/ALMB_CO.csv,2000-01-03,2026-06-30,6688,original
+denmark,Non-Financial,CARL-B.CO,Carlsberg A/S,Consumer Defensive,Beverages - Brewers,denmark/CARL_B_CO.csv,2000-01-03,2026-06-30,6688,original
+denmark,Bank,DANSKE.CO,Danske Bank A/S,Financial Services,Banks - Regional,denmark/DANSKE_CO.csv,2000-11-08,2026-06-30,6466,original
+denmark,Non-Financial,DEMANT.CO,Demant A/S,Healthcare,Medical Devices,denmark/DEMANT_CO.csv,2000-05-08,2026-06-30,6598,original
+denmark,Bank,GRLA.CO,GrønlandsBANKEN A/S,Financial Services,Banks - Regional,denmark/GRLA_CO.csv,2000-01-03,2026-06-29,6687,original
+denmark,Bank,JYSK.CO,Jyske Bank A/S,Financial Services,Banks - Regional,denmark/JYSK_CO.csv,2004-10-04,2026-06-30,5448,original
+denmark,Bank,NDA-DK.CO,Nordea Bank Abp,Financial Services,Banks - Regional,denmark/NDA_DK_CO.csv,2000-04-19,2026-06-30,6611,original
+denmark,Insurance,TRYG.CO,Tryg A/S,Financial Services,Insurance - Diversified,denmark/TRYG_CO.csv,2005-10-14,2026-06-30,5179,original
+france,Bank,ACA.PA,Crédit Agricole S.A.,Financial Services,Banks - Regional,france/ACA_PA.csv,2001-12-14,2026-06-30,6297,original
+france,Other Financial,AMUN.PA,Amundi S.A.,Financial Services,Asset Management,france/AMUN_PA.csv,2015-11-12,2026-06-30,2720,original
+france,Bank,BNP.PA,BNP Paribas SA,Financial Services,Banks - Regional,france/BNP_PA.csv,2000-01-03,2026-06-30,6806,original
+france,Insurance,COFA.PA,COFACE SA,Financial Services,Insurance - Reinsurance,france/COFA_PA.csv,2014-06-27,2026-06-30,3073,original
+france,Insurance,CS.PA,AXA SA,Financial Services,Insurance - Diversified,france/CS_PA.csv,2000-01-03,2026-06-30,6806,original
+france,Other Financial,EDEN.PA,Edenred SE,Financial Services,Credit Services,france/EDEN_PA.csv,2010-07-01,2026-06-30,4093,original
+france,Other Financial,ENX.PA,Euronext N.V.,Financial Services,Financial Data & Stock Exchanges,france/ENX_PA.csv,2014-06-20,2026-06-30,3078,original
+france,Bank,GLE.PA,Société Générale Société anonyme,Financial Services,Banks - Regional,france/GLE_PA.csv,2000-01-03,2026-06-30,6806,original
+france,Other Financial,MF.PA,Wendel,Financial Services,Asset Management,france/WENDEL_PA.csv,2000-01-03,2026-06-30,6806,recovered
+france,Other Financial,RF.PA,Eurazeo SE,Financial Services,Asset Management,france/RF_PA.csv,2000-01-03,2026-06-30,6806,original
+france,Insurance,SCR.PA,SCOR SE,Financial Services,Insurance - Reinsurance,france/SCR_PA.csv,2000-01-03,2026-06-30,6806,original
+germany,Insurance,ALV.DE,Allianz SE,Financial Services,Insurance - Diversified,germany/ALV_DE.csv,2000-01-03,2026-06-30,6769,original
+germany,Bank,CBK.DE,Commerzbank AG,Financial Services,Banks - Regional,germany/CBK_DE.csv,2000-01-03,2026-06-30,6769,original
+germany,Other Financial,DB1.DE,Deutsche Börse AG,Financial Services,Financial Data & Stock Exchanges,germany/DB1_DE.csv,2001-02-05,2026-06-30,6484,original
+germany,Bank,DBK.DE,Deutsche Bank Aktiengesellschaft,Financial Services,Banks - Regional,germany/DBK_DE.csv,2000-01-03,2026-06-30,6769,recovered
+germany,Insurance,HNR1.DE,Hannover Rück SE,Financial Services,Insurance - Reinsurance,germany/HNR1_DE.csv,2000-10-23,2026-06-30,6559,original
+germany,Other Financial,HYQ.DE,Hypoport SE,Financial Services,Credit Services,germany/HYQ_DE.csv,2007-10-29,2026-06-30,4739,original
+germany,Other Financial,MLP.DE,MLP SE,Financial Services,Asset Management,germany/MLP_DE.csv,2000-01-03,2026-06-30,6769,original
+germany,Insurance,MUV2.DE,Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München,Financial Services,Insurance - Reinsurance,germany/MUV2_DE.csv,2000-01-03,2026-06-30,6769,original
+germany,Other Financial,O4B.DE,OVB Holding AG,Financial Services,Capital Markets,germany/O4B_DE.csv,2006-07-21,2026-06-29,5062,original
+germany,Bank,PBB.DE,Deutsche Pfandbriefbank AG,Financial Services,Mortgage Finance,germany/PBB_DE.csv,2015-07-16,2026-06-30,2785,original
+germany,Non-Financial,SZU.DE,Südzucker AG,Consumer Defensive,Packaged Foods,germany/SZU_DE.csv,2000-01-03,2026-06-30,6769,original
+germany,Insurance,TLX.DE,Talanx AG,Financial Services,Insurance - Diversified,germany/TLX_DE.csv,2012-10-04,2026-06-30,3483,original
+germany,Non-Financial,WAC.DE,Wacker Neuson SE,Industrials,Farm & Heavy Construction Machinery,germany/WAC_DE.csv,2007-05-15,2026-06-30,4857,original
+germany,Bank,WUW.DE,Wuestenrot & Wuerttembergische AG,,,germany/WUW_DE.csv,2000-01-02,2026-06-29,6769,audit
+hongkong,Bank,0005.HK,HSBC Holdings plc,Financial Services,Banks - Diversified,hongkong/0005_HK.csv,2000-01-03,2026-06-30,6602,original
+hongkong,Other Financial,0016.HK,Sun Hung Kai Properties Limited,Real Estate,Real Estate - Development,hongkong/0016_HK.csv,2000-01-04,2026-06-30,6601,original
+hongkong,Bank,0023.HK,"The Bank of East Asia, Limited",Financial Services,Banks - Regional,hongkong/0023_HK.csv,2000-01-04,2026-06-30,6601,original
+hongkong,Other Financial,0235.HK,CSC Holdings Limited,Financial Services,Capital Markets,hongkong/0235_HK.csv,2005-09-29,2026-06-30,5114,original
+hongkong,Non-Financial,0306.HK,Kwoon Chung Bus Holdings Limited,Industrials,Railroads,hongkong/0306_HK.csv,2000-01-04,2026-06-30,6601,original
+hongkong,Other Financial,0388.HK,Hong Kong Exchanges and Clearing Limited,Financial Services,Financial Data & Stock Exchanges,hongkong/0388_HK.csv,2000-06-27,2026-06-30,6476,original
+hongkong,Bank,0440.HK,Dah Sing Financial Holdings Limited,Financial Services,Banks - Regional,hongkong/0440_HK.csv,2000-01-04,2026-06-30,6601,original
+hongkong,Non-Financial,0606.HK,SCE Intelligent Commercial Management Holdings Limited,Real Estate,Real Estate Services,hongkong/0606_HK.csv,2021-07-02,2026-06-30,1226,original
+hongkong,Bank,0626.HK,Public Financial Holdings Limited,Financial Services,Banks - Regional,hongkong/0626_HK.csv,2000-01-04,2026-06-30,6601,audit
+hongkong,Non-Financial,0655.HK,Hongkong Chinese Limited,Real Estate,Real Estate Services,hongkong/0655_HK.csv,2000-01-04,2026-06-30,6601,audit
+hongkong,Other Financial,0863.HK,OSL Group Limited,Financial Services,Capital Markets,hongkong/0863_HK.csv,2012-04-27,2026-06-30,3490,original
+hongkong,Bank,0939.HK,China Construction Bank Corporation,Financial Services,Banks - Diversified,hongkong/0939_HK.csv,2005-10-27,2026-06-30,5095,original
+hongkong,Insurance,0966.HK,China Taiping Insurance Holdings Company Limited,Financial Services,Insurance - Life,hongkong/0966_HK.csv,2000-06-29,2026-06-30,6474,original
+hongkong,Non-Financial,1111.HK,Huashi Group Holdings Limited,Communication Services,Advertising Agencies,hongkong/1111_HK.csv,2023-11-10,2026-06-30,645,audit
+hongkong,Non-Financial,1238.HK,Powerlong Real Estate Holdings Limited,Real Estate,Real Estate - Development,hongkong/1238_HK.csv,2009-10-14,2026-06-30,4116,audit
+hongkong,Bank,1288.HK,Agricultural Bank of China Limited,Financial Services,Banks - Diversified,hongkong/1288_HK.csv,2010-07-16,2026-06-30,3930,original
+hongkong,Insurance,1299.HK,AIA Group Limited,Financial Services,Insurance - Life,hongkong/1299_HK.csv,2010-10-29,2026-06-30,3857,original
+hongkong,Insurance,1336.HK,New China Life Insurance Company Ltd.,Financial Services,Insurance - Life,hongkong/1336_HK.csv,2011-12-15,2026-06-30,3576,original
+hongkong,Insurance,1339.HK,The People's Insurance Company (Group) of China Limited,Financial Services,Insurance - Property & Casualty,hongkong/1339_HK.csv,2012-12-07,2026-06-30,3335,original
+hongkong,Bank,1398.HK,Industrial and Commercial Bank of China Limited,Financial Services,Banks - Diversified,hongkong/1398_HK.csv,2006-10-27,2026-06-30,4846,original
+hongkong,Other Financial,1788.HK,Guotai Junan International Holdings Limited,Financial Services,Capital Markets,hongkong/1788_HK.csv,2010-07-08,2026-06-30,3936,original
+hongkong,Insurance,2318.HK,"Ping An Insurance (Group) Company of China, Ltd.",Financial Services,Insurance - Life,hongkong/2318_HK.csv,2004-06-24,2026-06-30,5434,original
+hongkong,Insurance,2328.HK,PICC Property and Casualty Company Limited,Financial Services,Insurance - Property & Casualty,hongkong/2328_HK.csv,2003-11-06,2026-06-30,5599,original
+hongkong,Bank,2356.HK,Dah Sing Banking Group Limited,Financial Services,Banks - Regional,hongkong/2356_HK.csv,2004-06-30,2026-06-30,5430,audit
+hongkong,Insurance,2378.HK,Prudential plc,Financial Services,Insurance - Life,hongkong/2378_HK.csv,2010-05-25,2026-06-30,3966,original
+hongkong,Bank,2388.HK,BOC Hong Kong (Holdings) Limited,Financial Services,Banks - Regional,hongkong/2388_HK.csv,2002-07-25,2026-06-30,5934,original
+hongkong,Insurance,2601.HK,"China Pacific Insurance (Group) Co., Ltd.",Financial Services,Insurance - Life,hongkong/2601_HK.csv,2009-12-23,2026-06-30,4067,original
+hongkong,Insurance,2628.HK,China Life Insurance Company Limited,Financial Services,Insurance - Life,hongkong/2628_HK.csv,2003-12-18,2026-06-30,5569,original
+hongkong,Bank,3328.HK,"Bank of Communications Co., Ltd.",Financial Services,Banks - Diversified,hongkong/3328_HK.csv,2005-06-23,2026-06-30,5182,original
+hongkong,Non-Financial,3888.HK,Kingsoft Corporation Limited,Communication Services,Electronic Gaming & Multimedia,hongkong/3888_HK.csv,2007-10-09,2026-06-30,4614,original
+hongkong,Bank,3968.HK,"China Merchants Bank Co., Ltd.",Financial Services,Banks - Regional,hongkong/3968_HK.csv,2006-09-22,2026-06-30,4870,original
+hongkong,Bank,3988.HK,Bank of China Limited,Financial Services,Banks - Diversified,hongkong/3988_HK.csv,2006-06-01,2026-06-30,4951,original
+hongkong,Non-Financial,6809.HK,MONTAGE TECH,Technology,Semiconductors,hongkong/6809_HK.csv,2026-02-09,2026-06-30,93,original
+india,Bank,AUBANK.NS,AU Small Finance Bank Limited,Financial Services,Banks - Regional,india/AUBANK_NS.csv,2017-07-11,2026-06-30,2218,original
+india,Bank,AXISBANK.NS,Axis Bank Limited,Financial Services,Banks - Regional,india/AXISBANK_NS.csv,2000-01-03,2026-06-30,6608,original
+india,Other Financial,BAJAJFINSV.NS,Bajaj Finserv Ltd.,Financial Services,Financial Conglomerates,india/BAJAJFINSV_NS.csv,2002-08-12,2026-06-30,5926,original
+india,Other Financial,BAJFINANCE.NS,Bajaj Finance Limited,Financial Services,Credit Services,india/BAJFINANCE_NS.csv,2002-07-01,2026-06-30,5958,original
+india,Bank,BANDHANBNK.NS,Bandhan Bank Limited,Financial Services,Banks - Regional,india/BANDHANBNK_NS.csv,2018-03-27,2026-06-30,2041,original
+india,Bank,BANKBARODA.NS,Bank of Baroda Limited,Financial Services,Banks - Regional,india/BANKBARODA_NS.csv,2002-07-01,2026-06-30,5958,original
+india,Bank,BANKINDIA.NS,Bank of India Limited,Financial Services,Banks - Regional,india/BANKINDIA_NS.csv,2002-07-01,2026-06-30,5958,audit
+india,Other Financial,BSE.NS,BSE Limited,Financial Services,Financial Data & Stock Exchanges,india/BSE_NS.csv,2017-02-03,2026-06-30,2324,original
+india,Bank,CANBK.NS,Canara Bank,Financial Services,Banks - Regional,india/CANBK_NS.csv,2002-12-23,2026-06-30,5833,original
+india,Other Financial,CDSL.NS,Central Depository Services (India) Limited,Financial Services,Capital Markets,india/CDSL_NS.csv,2017-06-30,2026-06-30,2225,original
+india,Bank,CENTRALBK.NS,Central Bank of India,Financial Services,Banks - Regional,india/CENTRALBK_NS.csv,2007-08-21,2026-06-30,4652,audit
+india,Other Financial,CHOLAFIN.NS,Cholamandalam Investment and Finance Company Limited,Financial Services,Credit Services,india/CHOLAFIN_NS.csv,2002-07-01,2026-06-30,5957,original
+india,Bank,CSBBANK.NS,CSB Bank Limited,Financial Services,Banks - Regional,india/CSBBANK_NS.csv,2019-12-04,2026-06-30,1628,audit
+india,Bank,CUB.NS,City Union Bank Limited,Financial Services,Banks - Regional,india/CUB_NS.csv,2002-07-01,2026-06-30,5961,audit
+india,Bank,DCBBANK.NS,DCB Bank Limited,Financial Services,Banks - Regional,india/DCBBANK_NS.csv,2006-10-27,2026-06-30,4853,audit
+india,Bank,DHANBANK.NS,Dhanlaxmi Bank Limited,Financial Services,Banks - Regional,india/DHANBANK_NS.csv,2004-04-01,2026-06-30,5500,audit
+india,Bank,EQUITASBNK.NS,Equitas Small Finance Bank Limited,Financial Services,Banks - Regional,india/EQUITASBNK_NS.csv,2020-11-02,2026-06-30,1400,audit
+india,Bank,FEDERALBNK.NS,The Federal Bank Limited,Financial Services,Banks - Regional,india/FEDERALBNK_NS.csv,2000-01-03,2026-06-30,6609,original
+india,Insurance,GICRE.NS,General Insurance Corporation of India,Financial Services,Insurance - Reinsurance,india/GICRE_NS.csv,2017-10-25,2026-06-30,2145,original
+india,Insurance,GODIGIT.NS,GO DIGIT GENERAL INS LTD,Financial Services,Insurance - Property & Casualty,india/GODIGIT_NS.csv,2024-05-23,2026-06-30,522,audit
+india,Other Financial,HDFCAMC.NS,HDFC Asset Management Company Limited,Financial Services,Asset Management,india/HDFCAMC_NS.csv,2018-08-06,2026-06-30,1949,original
+india,Bank,HDFCBANK.NS,HDFC Bank Limited,Financial Services,Banks - Regional,india/HDFCBANK_NS.csv,2000-01-03,2026-06-30,6611,recovered
+india,Insurance,HDFCLIFE.NS,HDFC Life Insurance Company Limited,Financial Services,Insurance - Life,india/HDFCLIFE_NS.csv,2017-11-17,2026-06-30,2129,original
+india,Bank,ICICIBANK.NS,ICICI Bank Limited,Financial Services,Banks - Regional,india/ICICIBANK_NS.csv,2002-07-01,2026-06-30,5958,original
+india,Insurance,ICICIGI.NS,ICICI Lombard General Insurance Company Limited,Financial Services,Insurance - Diversified,india/ICICIGI_NS.csv,2017-09-27,2026-06-30,2164,original
+india,Insurance,ICICIPRULI.NS,ICICI Prudential Life Insurance Company Limited,Financial Services,Insurance - Life,india/ICICIPRULI_NS.csv,2016-09-29,2026-06-30,2409,original
+india,Bank,IDFCFIRSTB.NS,IDFC First Bank Limited,Financial Services,Banks - Regional,india/IDFCFIRSTB_NS.csv,2015-11-06,2026-06-30,2629,original
+india,Bank,INDIANB.NS,Indian Bank,Financial Services,Banks - Regional,india/INDIANB_NS.csv,2007-03-01,2026-06-30,4770,audit
+india,Bank,INDUSINDBK.NS,IndusInd Bank Limited,Financial Services,Banks - Regional,india/INDUSINDBK_NS.csv,2002-07-01,2026-06-30,5958,original
+india,Bank,IOB.NS,Indian Overseas Bank,Financial Services,Banks - Regional,india/IOB_NS.csv,2002-07-01,2026-06-30,5958,audit
+india,Bank,J&KBANK.NS,Jammu and Kashmir Bank Limited,Financial Services,Banks - Regional,india/J&KBANK_NS.csv,2002-08-12,2026-06-30,5927,audit
+india,Bank,KARURVYSYA.NS,The Karur Vysya Bank Limited,Financial Services,Banks - Regional,india/KARURVYSYA_NS.csv,2000-01-03,2026-06-30,6608,audit
+india,Bank,KOTAKBANK.NS,Kotak Mahindra Bank Limited,Financial Services,Banks - Regional,india/KOTAKBANK_NS.csv,2001-07-02,2026-06-30,6220,original
+india,Bank,KTKBANK.NS,The Karnataka Bank Limited,Financial Services,Banks - Regional,india/KTKBANK_NS.csv,2016-06-30,2026-06-30,2471,audit
+india,Insurance,LICI.NS,Life Insurance Corporation of India,Financial Services,Insurance - Life,india/LICI_NS.csv,2022-05-17,2026-06-30,1020,audit
+india,Bank,MAHABANK.NS,Bank of Maharashtra,Financial Services,Banks - Regional,india/MAHABANK_NS.csv,2004-04-12,2026-06-30,5494,audit
+india,Other Financial,MCX.NS,Multi Commodity Exchange of India Limited,Financial Services,Financial Data & Stock Exchanges,india/MCX_NS.csv,2012-03-09,2026-06-30,3530,original
+india,Other Financial,MUTHOOTFIN.NS,Muthoot Finance Limited,Financial Services,Credit Services,india/MUTHOOTFIN_NS.csv,2011-05-06,2026-06-30,3737,original
+india,Other Financial,NAM-INDIA.NS,Nippon Life India Asset Management Limited,Financial Services,Asset Management,india/NIPPONAMC_NS.csv,2017-11-06,2026-06-30,2137,recovered
+india,Insurance,NIACL.NS,The New India Assurance Company Limited,Financial Services,Insurance - Diversified,india/NIACL_NS.csv,2017-11-13,2026-06-30,2133,original
+india,Other Financial,PFC.NS,Power Finance Corporation Limited,Financial Services,Credit Services,india/PFC_NS.csv,2007-02-23,2026-06-30,4774,original
+india,Bank,PNB.NS,Punjab National Bank,Financial Services,Banks - Regional,india/PNB_NS.csv,2002-07-01,2026-06-30,5960,original
+india,Other Financial,POONAWALLA.NS,Poonawalla Fincorp Limited,Financial Services,Credit Services,india/POONAWALLA_NS.csv,2004-04-27,2026-06-30,5484,original
+india,Bank,PSB.NS,Punjab & Sind Bank,Financial Services,Banks - Regional,india/PSB_NS.csv,2010-12-30,2026-06-30,3823,audit
+india,Bank,RBLBANK.NS,RBL Bank Limited,Financial Services,Banks - Regional,india/RBLBANK_NS.csv,2016-08-31,2026-06-30,2429,audit
+india,Other Financial,RECLTD.NS,REC Limited,Financial Services,Credit Services,india/RECLTD_NS.csv,2008-03-12,2026-06-30,4511,original
+india,Insurance,SBILIFE.NS,SBI Life Insurance Company Limited,Financial Services,Insurance - Life,india/SBILIFE_NS.csv,2017-10-03,2026-06-30,2161,original
+india,Bank,SBIN.NS,State Bank of India,Financial Services,Banks - Regional,india/SBIN_NS.csv,2000-01-03,2026-06-30,6609,original
+india,Bank,SOUTHBANK.NS,The South Indian Bank Limited,Financial Services,Banks - Regional,india/SOUTHBANK_NS.csv,2000-01-03,2026-06-30,6607,audit
+india,Insurance,STARHEALTH.NS,Star Health and Allied Insurance Company Limited,Financial Services,Insurance - Life,india/STARHEALTH_NS.csv,2021-12-10,2026-06-30,1127,audit
+india,Bank,TMB.NS,Tamilnad Mercantile Bank Limited,Financial Services,Banks - Regional,india/TMB_NS.csv,2022-09-15,2026-06-30,935,audit
+india,Bank,UCOBANK.NS,UCO Bank,Financial Services,Banks - Regional,india/UCOBANK_NS.csv,2003-10-09,2026-06-30,5626,audit
+india,Bank,UJJIVANSFB.NS,Ujjivan Small Finance Bank Limited,Financial Services,Banks - Regional,india/UJJIVANSFB_NS.csv,2019-12-12,2026-06-30,1622,audit
+india,Bank,UNIONBANK.NS,Union Bank of India,Financial Services,Banks - Regional,india/UNIONBANK_NS.csv,2002-09-24,2026-06-30,5899,original
+india,Other Financial,UTIAMC.NS,UTI Asset Management Company Limited,Financial Services,Asset Management,india/UTIAMC_NS.csv,2020-10-13,2026-06-30,1415,original
+india,Bank,YESBANK.NS,Yes Bank Limited,Financial Services,Banks - Regional,india/YESBANK_NS.csv,2005-07-12,2026-06-30,5174,original
+indonesia,Insurance,ABDA.JK,PT Asuransi Bina Dana Arta Tbk,Financial Services,Insurance - Property & Casualty,indonesia/ABDA_JK.csv,2001-10-12,2026-06-30,6130,audit
+indonesia,Bank,AGRO.JK,PT Bank Raya Indonesia Tbk,Financial Services,Banks - Regional,indonesia/AGRO_JK.csv,2004-06-18,2026-06-30,5430,audit
+indonesia,Insurance,AHAP.JK,PT Asuransi Harta Aman Pratama Tbk,Financial Services,Insurance - Property & Casualty,indonesia/AHAP_JK.csv,2003-09-15,2026-06-30,5629,audit
+indonesia,Insurance,AMAG.JK,PT Asuransi Multi Artha Guna Tbk,Financial Services,Insurance - Property & Casualty,indonesia/AMAG_JK.csv,2005-12-23,2026-06-30,5047,audit
+indonesia,Bank,ARTO.JK,PT Bank Jago Tbk,Financial Services,Banks - Regional,indonesia/ARTO_JK.csv,2016-01-12,2026-06-30,2568,audit
+indonesia,Insurance,ASBI.JK,PT Asuransi Bintang Tbk,Financial Services,Insurance - Diversified,indonesia/ASBI_JK.csv,2000-10-03,2026-06-30,6398,audit
+indonesia,Insurance,ASDM.JK,PT Asuransi Dayin Mitra Tbk,Financial Services,Insurance - Diversified,indonesia/ASDM_JK.csv,2002-05-30,2026-06-30,5966,original
+indonesia,Insurance,ASJT.JK,PT Asuransi Jasa Tania Tbk,Financial Services,Insurance - Property & Casualty,indonesia/ASJT_JK.csv,2003-12-29,2026-06-30,5554,audit
+indonesia,Insurance,ASRM.JK,PT Asuransi Ramayana Tbk,Financial Services,Insurance - Property & Casualty,indonesia/ASRM_JK.csv,2005-09-29,2026-06-30,5106,audit
+indonesia,Bank,BABP.JK,PT Bank MNC Internasional Tbk,Financial Services,Banks - Regional,indonesia/BABP_JK.csv,2002-07-15,2026-06-30,5934,audit
+indonesia,Bank,BBCA.JK,PT Bank Central Asia Tbk,Financial Services,Banks - Regional,indonesia/BBCA_JK.csv,2004-06-08,2026-06-30,5438,original
+indonesia,Bank,BBKP.JK,PT Bank KB Indonesia Tbk,Financial Services,Banks - Regional,indonesia/BBKP_JK.csv,2006-07-10,2026-06-30,4907,audit
+indonesia,Bank,BBNI.JK,PT Bank Negara Indonesia (Persero) Tbk,Financial Services,Banks - Regional,indonesia/BBNI_JK.csv,2003-12-23,2026-06-30,5558,original
+indonesia,Bank,BBRI.JK,PT Bank Rakyat Indonesia (Persero) Tbk,Financial Services,Banks - Regional,indonesia/BBRI_JK.csv,2003-11-10,2026-06-30,5589,original
+indonesia,Bank,BBTN.JK,PT Bank Tabungan Negara (Persero) Tbk,Financial Services,Banks - Regional,indonesia/BBTN_JK.csv,2009-12-17,2026-06-30,4060,original
+indonesia,Bank,BDMN.JK,PT Bank Danamon Indonesia Tbk,Financial Services,Banks - Regional,indonesia/BDMN_JK.csv,2003-01-22,2026-06-30,5797,original
+indonesia,Bank,BJBR.JK,PT Bank Pembangunan Daerah Jawa Barat dan Banten Tbk,Financial Services,Banks - Regional,indonesia/BJBR_JK.csv,2010-07-08,2026-06-30,3925,original
+indonesia,Bank,BJTM.JK,PT Bank Pembangunan Daerah Jawa Timur Tbk,Financial Services,Banks - Regional,indonesia/BJTM_JK.csv,2012-07-12,2026-06-30,3427,original
+indonesia,Bank,BKSW.JK,PT Bank QNB Indonesia Tbk,Financial Services,Banks - Regional,indonesia/BKSW_JK.csv,2002-11-21,2026-06-30,5841,audit
+indonesia,Bank,BMAS.JK,PT Bank Maspion Indonesia Tbk,Financial Services,Banks - Regional,indonesia/BMAS_JK.csv,2013-07-11,2026-06-30,3183,audit
+indonesia,Bank,BMRI.JK,PT Bank Mandiri (Persero) Tbk,Financial Services,Banks - Regional,indonesia/BMRI_JK.csv,2003-07-14,2026-06-30,5674,original
+indonesia,Bank,BNBA.JK,PT Bank Bumi Arta Tbk,Financial Services,Banks - Regional,indonesia/BNBA_JK.csv,2006-06-01,2026-06-30,4934,audit
+indonesia,Bank,BNGA.JK,PT Bank CIMB Niaga Tbk,Financial Services,Banks - Regional,indonesia/BNGA_JK.csv,2002-12-11,2026-06-30,5826,original
+indonesia,Bank,BNII.JK,PT Bank Maybank Indonesia Tbk,Financial Services,Banks - Regional,indonesia/BNII_JK.csv,2004-10-11,2026-06-30,5348,audit
+indonesia,Bank,BNLI.JK,PT Bank Permata Tbk,Financial Services,Banks - Regional,indonesia/BNLI_JK.csv,2004-06-08,2026-06-30,5438,original
+indonesia,Bank,BRIS.JK,PT Bank Syariah Indonesia Tbk,Financial Services,Banks - Regional,indonesia/BRIS_JK.csv,2018-05-09,2026-06-30,1989,audit
+indonesia,Bank,BSWD.JK,PT Bank of India Indonesia Tbk,Financial Services,Banks - Regional,indonesia/BSWD_JK.csv,2002-05-02,2026-06-29,5987,audit
+indonesia,Bank,BTPN.JK,PT Bank SMBC Indonesia Tbk,Financial Services,Banks - Regional,indonesia/BTPN_JK.csv,2008-03-12,2026-06-30,4490,audit
+indonesia,Bank,BTPS.JK,PT Bank BTPN Syariah Tbk,Financial Services,Banks - Regional,indonesia/BTPS_JK.csv,2018-05-08,2026-06-30,1989,audit
+indonesia,Insurance,LIFE.JK,PT MSIG Life Insurance Indonesia Tbk,Financial Services,Insurance - Life,indonesia/LIFE_JK.csv,2019-07-09,2026-06-30,1686,audit
+indonesia,Insurance,LPGI.JK,PT Lippo General Insurance Tbk,Financial Services,Insurance - Diversified,indonesia/LPGI_JK.csv,2001-05-16,2026-06-29,6236,original
+indonesia,Bank,MCOR.JK,PT Bank China Construction Bank Indonesia Tbk,Financial Services,Banks - Regional,indonesia/MCOR_JK.csv,2007-07-03,2026-06-30,4658,audit
+indonesia,Bank,MEGA.JK,PT Bank Mega Tbk,Financial Services,Banks - Regional,indonesia/MEGA_JK.csv,2005-09-29,2026-06-30,5106,audit
+indonesia,Insurance,MREI.JK,PT Maskapai Reasuransi Indonesia Tbk,Financial Services,Insurance - Reinsurance,indonesia/MREI_JK.csv,2005-09-29,2026-06-29,5105,audit
+indonesia,Bank,NISP.JK,PT Bank OCBC NISP Tbk,Financial Services,Banks - Regional,indonesia/NISP_JK.csv,2003-02-10,2026-06-30,5784,audit
+indonesia,Bank,PNBN.JK,PT Bank Pan Indonesia Tbk,Financial Services,Banks - Regional,indonesia/PNBN_JK.csv,2002-09-03,2026-06-30,5898,original
+indonesia,Insurance,PNIN.JK,PT Paninvest Tbk,Financial Services,Insurance - Life,indonesia/PNIN_JK.csv,2003-06-03,2026-06-30,5702,audit
+indonesia,Insurance,VINS.JK,PT Victoria Insurance Tbk,Financial Services,Insurance - Property & Casualty,indonesia/VINS_JK.csv,2015-09-28,2026-06-30,2638,audit
+italy,Other Financial,ANIM.MI,Anima Holding SpA,Financial Services,Asset Management,italy/ANIM_MI.csv,2014-04-16,2026-06-30,3098,original
+italy,Other Financial,AZM.MI,Azimut Holding S.p.A.,Financial Services,Asset Management,italy/AZM_MI.csv,2004-07-07,2026-06-30,5590,original
+italy,Bank,BAMI.MI,Banco BPM S.p.A.,Financial Services,Banks - Regional,italy/BAMI_MI.csv,2000-01-03,2026-06-30,6767,original
+italy,Bank,BDB.MI,Banco di Desio e della Brianza,,,italy/BDB_MI.csv,2000-01-02,2026-06-29,6767,audit
+italy,Bank,BGN.MI,Banca Generali S.p.A.,Financial Services,Banks - Regional,italy/BGN_MI.csv,2006-11-15,2026-06-30,4979,original
+italy,Bank,BMPS.MI,Banca Monte dei Paschi di Siena S.p.A.,Financial Services,Banks - Regional,italy/BMPS_MI.csv,2000-01-03,2026-06-30,6767,original
+italy,Bank,BPE.MI,BPER Banca SpA,Financial Services,Banks - Regional,italy/BPE_MI.csv,2000-01-03,2026-06-30,6767,original
+italy,Bank,CE.MI,Credito Emiliano S.p.A.,Financial Services,Banks - Regional,italy/CE_MI.csv,2000-01-03,2026-06-30,6767,original
+italy,Bank,FBK.MI,FinecoBank Banca Fineco S.p.A.,Financial Services,Banks - Regional,italy/FBK_MI.csv,2014-07-02,2026-06-30,3046,original
+italy,Insurance,G.MI,Assicurazioni Generali S.p.A.,Financial Services,Insurance - Diversified,italy/G_MI.csv,2000-01-03,2026-06-30,6767,original
+italy,Bank,IF.MI,Banca Ifis SpA,,,italy/IF_MI.csv,2000-01-02,2026-06-29,6767,audit
+italy,Bank,ISP.MI,Intesa Sanpaolo S.p.A.,Financial Services,Banks - Regional,italy/ISP_MI.csv,2000-01-03,2026-06-30,6767,original
+italy,Bank,MB.MI,Mediobanca Banca di Credito Finanziario S.p.A.,Financial Services,Banks - Regional,italy/MB_MI.csv,2000-01-03,2026-06-30,6767,original
+italy,Non-Financial,PST.MI,Poste Italiane S.p.A.,Industrials,Conglomerates,italy/PST_MI.csv,2015-10-27,2026-06-30,2711,original
+italy,Bank,UCG.MI,UniCredit S.p.A.,Financial Services,Banks - Regional,italy/UCG_MI.csv,2000-01-03,2026-06-30,6767,original
+italy,Insurance,UNI.MI,Unipol Assicurazioni S.p.A.,Financial Services,Insurance - Property & Casualty,italy/UNI_MI.csv,2000-01-03,2026-06-30,6767,original
+japan,Bank,5831.T,"Shizuoka Financial Group,Inc.",Financial Services,Banks - Regional,japan/5831_T.csv,2022-10-03,2026-06-30,915,audit
+japan,Bank,7161.T,"Jimoto Holdings, Inc.",Financial Services,Banks - Regional,japan/7161_T.csv,2012-10-01,2026-06-30,3379,audit
+japan,Other Financial,7164.T,"ZENKOKU HOSHO Co.,Ltd.",Financial Services,Credit Services,japan/7164_T.csv,2012-12-19,2026-06-30,3324,audit
+japan,Insurance,7181.T,"Japan Post Insurance Co., Ltd.",Financial Services,Insurance - Life,japan/7181_T.csv,2015-11-04,2026-06-30,2623,audit
+japan,Bank,7182.T,"JAPAN POST BANK Co., Ltd.",Financial Services,Banks - Regional,japan/7182_T.csv,2015-11-04,2026-06-30,2623,audit
+japan,Other Financial,8253.T,"Credit Saison Co., Ltd.",Financial Services,Credit Services,japan/8253_T.csv,2000-01-04,2026-06-30,6610,original
+japan,Bank,8304.T,"Aozora Bank, Ltd.",Financial Services,Banks - Regional,japan/8304_T.csv,2006-11-14,2026-06-30,4820,audit
+japan,Bank,8306.T,"Mitsubishi UFJ Financial Group, Inc.",Financial Services,Banks - Diversified,japan/8306_T.csv,2005-09-29,2026-06-30,5113,original
+japan,Bank,8308.T,"Resona Holdings, Inc.",Financial Services,Banks - Regional,japan/8308_T.csv,2000-01-04,2026-06-30,6610,original
+japan,Bank,8309.T,"Sumitomo Mitsui Trust Group, Inc.",Financial Services,Banks - Regional,japan/8309_T.csv,2001-01-01,2026-06-30,6351,original
+japan,Bank,8316.T,"Sumitomo Mitsui Financial Group, Inc.",Financial Services,Banks - Diversified,japan/8316_T.csv,2000-01-04,2026-06-30,6610,original
+japan,Bank,8331.T,"The Chiba Bank, Ltd.",Financial Services,Banks - Regional,japan/8331_T.csv,2000-01-04,2026-06-30,6610,original
+japan,Bank,8334.T,"The Gunma Bank, Ltd.",Financial Services,Banks - Regional,japan/8334_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8336.T,"The Musashino Bank, Ltd.",Financial Services,Banks - Regional,japan/8336_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8338.T,"Tsukuba Bank, Ltd.",Financial Services,Banks - Regional,japan/8338_T.csv,2001-01-04,2026-06-30,6348,audit
+japan,Bank,8343.T,"The Akita Bank, Ltd.",Financial Services,Banks - Regional,japan/8343_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8344.T,"The Yamagata Bank, Ltd.",Financial Services,Banks - Regional,japan/8344_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8345.T,"The Bank of Iwate, Ltd.",Financial Services,Banks - Regional,japan/8345_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8354.T,"Fukuoka Financial Group, Inc.",Financial Services,Banks - Regional,japan/8354_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8358.T,Suruga Bank Ltd.,Financial Services,Banks - Regional,japan/8358_T.csv,2001-01-01,2026-06-30,6351,original
+japan,Bank,8361.T,"The Ogaki Kyoritsu Bank, Ltd.",Financial Services,Banks - Regional,japan/8361_T.csv,2001-01-01,2026-06-30,6351,original
+japan,Bank,8366.T,"The Shiga Bank, Ltd.",Financial Services,Banks - Regional,japan/8366_T.csv,2001-01-01,2026-06-30,6351,original
+japan,Bank,8368.T,"The Hyakugo Bank, Ltd.",Financial Services,Banks - Regional,japan/8368_T.csv,2001-01-01,2026-06-30,6351,original
+japan,Bank,8370.T,"The Kiyo Bank, Ltd.",Financial Services,Banks - Regional,japan/8370_T.csv,2013-10-01,2026-06-30,3112,audit
+japan,Bank,8377.T,"Hokuhoku Financial Group, Inc.",Financial Services,Banks - Regional,japan/8377_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8381.T,"The San-in Godo Bank,Ltd.",Financial Services,Banks - Regional,japan/8381_T.csv,2001-01-01,2026-06-30,6351,original
+japan,Bank,8383.T,"The Tottori Bank, Ltd.",Financial Services,Banks - Regional,japan/8383_T.csv,2001-01-04,2026-06-30,6348,audit
+japan,Bank,8386.T,"The Hyakujushi Bank, Ltd.",Financial Services,Banks - Regional,japan/8386_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8387.T,"The Shikoku Bank, Ltd.",Financial Services,Banks - Regional,japan/8387_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8388.T,"The Awa Bank, Ltd.",Financial Services,Banks - Regional,japan/8388_T.csv,2001-01-01,2026-06-30,6351,recovered
+japan,Bank,8392.T,"The Oita Bank, Ltd.",Financial Services,Banks - Regional,japan/8392_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8393.T,"The Miyazaki Bank, Ltd.",Financial Services,Banks - Regional,japan/8393_T.csv,2001-01-01,2026-06-30,6351,recovered
+japan,Bank,8395.T,The Bank of Saga Ltd.,Financial Services,Banks - Regional,japan/8395_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8399.T,"Bank of The Ryukyus, Limited",Financial Services,Banks - Regional,japan/8399_T.csv,2001-01-01,2026-06-30,6351,recovered
+japan,Bank,8410.T,"Seven Bank, Ltd.",Financial Services,Banks - Regional,japan/8410_T.csv,2010-02-22,2026-06-30,4020,audit
+japan,Bank,8411.T,"Mizuho Financial Group, Inc.",Financial Services,Banks - Regional,japan/8411_T.csv,2003-03-12,2026-06-30,5779,original
+japan,Bank,8416.T,"The Bank Of Kochi, Ltd.",Financial Services,Banks - Regional,japan/8416_T.csv,2006-03-01,2026-06-30,5004,audit
+japan,Bank,8418.T,"Yamaguchi Financial Group, Inc.",Financial Services,Banks - Regional,japan/8418_T.csv,2001-01-01,2026-06-30,6351,recovered
+japan,Non-Financial,8424.T,"Fuyo General Lease Co., Ltd.",Industrials,Rental & Leasing Services,japan/8424_T.csv,2004-12-07,2026-06-30,5325,recovered
+japan,Other Financial,8473.T,"SBI Holdings, Inc.",Financial Services,Financial Conglomerates,japan/8473_T.csv,2001-01-04,2026-06-30,6348,recovered
+japan,Bank,8522.T,"The Bank of Nagoya, Ltd.",Financial Services,Banks - Regional,japan/8522_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8524.T,"North Pacific Bank,Ltd.",Financial Services,Banks - Regional,japan/8524_T.csv,2012-10-01,2026-06-30,3379,audit
+japan,Bank,8537.T,"The Taiko Bank,Ltd.",Financial Services,Banks - Regional,japan/8537_T.csv,2008-02-25,2026-06-30,4507,audit
+japan,Bank,8541.T,"The Ehime Bank, Ltd.",Financial Services,Banks - Regional,japan/8541_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8542.T,"Tomato Bank, Ltd.",Financial Services,Banks - Regional,japan/8542_T.csv,2001-01-05,2026-06-30,6347,audit
+japan,Bank,8544.T,"The Keiyo Bank, Ltd.",Financial Services,Banks - Regional,japan/8544_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8550.T,"The Tochigi Bank, Ltd.",Financial Services,Banks - Regional,japan/8550_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8558.T,"The Towa Bank, Ltd.",Financial Services,Banks - Regional,japan/8558_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Bank,8562.T,"The Fukushima Bank, Ltd.",Financial Services,Banks - Regional,japan/8562_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Other Financial,8566.T,"Ricoh Leasing Company, Ltd.",Financial Services,Credit Services,japan/8566_T.csv,2001-01-04,2026-06-30,6348,audit
+japan,Other Financial,8591.T,ORIX Corporation,Financial Services,Financial Conglomerates,japan/8591_T.csv,2001-01-01,2026-06-30,6351,recovered
+japan,Other Financial,8601.T,Daiwa Securities Group Inc.,Financial Services,Capital Markets,japan/8601_T.csv,2000-01-04,2026-06-30,6610,recovered
+japan,Other Financial,8604.T,"Nomura Holdings, Inc.",Financial Services,Capital Markets,japan/8604_T.csv,2000-01-04,2026-06-30,6610,original
+japan,Other Financial,8609.T,Okasan Securities Group Inc.,Financial Services,Capital Markets,japan/8609_T.csv,2001-01-01,2026-06-30,6351,original
+japan,Insurance,8630.T,"Sompo Holdings, Inc.",Financial Services,Insurance - Property & Casualty,japan/8630_T.csv,2010-04-01,2026-06-30,3993,recovered
+japan,Other Financial,8697.T,"Japan Exchange Group, Inc.",Financial Services,Financial Data & Stock Exchanges,japan/8697_T.csv,2008-09-05,2026-06-30,4373,original
+japan,Other Financial,8698.T,"Monex Group, Inc.",Financial Services,Capital Markets,japan/8698_T.csv,2004-08-02,2026-06-30,5416,original
+japan,Bank,8713.T,FIDEA Holdings Co. Ltd.,Financial Services,Banks - Regional,japan/8713_T.csv,2006-02-22,2026-06-30,5009,audit
+japan,Bank,8714.T,"Senshu Ikeda Holdings, Inc.",Financial Services,Banks - Regional,japan/8714_T.csv,2001-01-01,2026-06-30,6351,audit
+japan,Insurance,8715.T,"Anicom Holdings, Inc.",Financial Services,Insurance - Property & Casualty,japan/8715_T.csv,2010-03-03,2026-06-30,4013,audit
+japan,Insurance,8725.T,"MS&AD Insurance Group Holdings, Inc.",Financial Services,Insurance - Property & Casualty,japan/8725_T.csv,2008-04-01,2026-06-30,4482,original
+japan,Insurance,8729.T,SONY FINANCIAL GROUP INC,Financial Services,Insurance - Life,japan/8729_T.csv,2025-09-29,2026-06-30,183,original
+japan,Insurance,8750.T,"Daiichi Life Group, Inc.",Financial Services,Insurance - Life,japan/8750_T.csv,2010-04-01,2026-06-30,3993,original
+japan,Insurance,8766.T,"Tokio Marine Holdings, Inc.",Financial Services,Insurance - Property & Casualty,japan/8766_T.csv,2000-01-04,2026-06-30,6610,recovered
+japan,Insurance,8795.T,"T&D Holdings, Inc.",Financial Services,Insurance - Life,japan/8795_T.csv,2004-04-01,2026-06-30,5503,original
+korea,Insurance,000370.KS,"Hanwha General Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,korea/000370_KS.csv,2000-01-04,2026-06-30,6622,audit
+korea,Insurance,000400.KS,"Lotte Non - Life Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,korea/000400_KS.csv,2002-01-28,2026-06-30,6083,audit
+korea,Insurance,000540.KS,"Heungkuk Fire&Marine Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,korea/000540_KS.csv,2000-01-04,2026-06-30,6622,audit
+korea,Insurance,000810.KS,"Samsung Fire & Marine Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,korea/000810_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Insurance,001450.KS,"Hyundai Marine & Fire Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,korea/001450_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Insurance,003690.KS,Korean Reinsurance Company,Financial Services,Insurance - Reinsurance,korea/003690_KS.csv,2005-09-29,2026-06-30,5125,original
+korea,Insurance,005830.KS,"DB Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,korea/005830_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Non-Financial,005930.KS,"Samsung Electronics Co., Ltd.",Technology,Consumer Electronics,korea/005930_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Other Financial,006800.KS,"Mirae Asset Securities Co., Ltd.",Financial Services,Capital Markets,korea/006800_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Other Financial,016360.KS,"Samsung Securities Co.,Ltd.",Financial Services,Capital Markets,korea/016360_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Bank,024110.KS,Industrial Bank of Korea,Financial Services,Banks - Regional,korea/024110_KS.csv,2000-02-11,2026-06-30,6594,original
+korea,Other Financial,029780.KS,"Samsung Card Co., Ltd.",Financial Services,Credit Services,korea/029780_KS.csv,2007-06-27,2026-06-30,4690,original
+korea,Non-Financial,030200.KS,KT Corporation,Communication Services,Telecom Services,korea/030200_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Insurance,032830.KS,"Samsung Life Insurance Co., Ltd.",Financial Services,Insurance - Life,korea/032830_KS.csv,2010-05-12,2026-06-30,3966,original
+korea,Non-Financial,035420.KS,NAVER Corporation,Communication Services,Internet Content & Information,korea/035420_KS.csv,2002-10-29,2026-06-30,5887,original
+korea,Non-Financial,035720.KS,Kakao Corp.,Communication Services,Internet Content & Information,korea/035720_KS.csv,2000-02-11,2026-06-30,6594,original
+korea,Non-Financial,036570.KS,NC Corporation,Communication Services,Electronic Gaming & Multimedia,korea/036570_KS.csv,2000-07-12,2026-06-30,6486,original
+korea,Other Financial,039490.KS,"Kiwoom Securities Co., Ltd.",Financial Services,Capital Markets,korea/039490_KS.csv,2004-04-27,2026-06-30,5497,original
+korea,Bank,055550.KS,"Shinhan Financial Group Co., Ltd.",Financial Services,Banks - Regional,korea/055550_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Other Financial,071050.KS,"Korea Investment Holdings Co., Ltd.",Financial Services,Capital Markets,korea/071050_KS.csv,2003-01-23,2026-06-30,5825,original
+korea,Bank,086790.KS,Hana Financial Group Inc.,Financial Services,Banks - Regional,korea/086790_KS.csv,2002-12-13,2026-06-30,5854,original
+korea,Insurance,088350.KS,"Hanwha Life Insurance Co., Ltd.",Financial Services,Insurance - Life,korea/088350_KS.csv,2010-03-17,2026-06-30,4005,original
+korea,Bank,105560.KS,KB Financial Group Inc.,Financial Services,Banks - Regional,korea/105560_KS.csv,2001-12-25,2026-06-30,6107,original
+korea,Other Financial,138040.KS,Meritz Financial Group Inc.,Financial Services,Capital Markets,korea/138040_KS.csv,2011-05-13,2026-06-30,3716,audit
+korea,Bank,138930.KS,BNK Financial Group Inc.,Financial Services,Banks - Regional,korea/138930_KS.csv,2011-03-30,2026-06-30,3746,original
+korea,Bank,139130.KS,"iM Financial Group Co., Ltd.",Financial Services,Banks - Regional,korea/139130_KS.csv,2011-06-07,2026-06-30,3700,original
+korea,Bank,175330.KS,"JB Financial Group Co., Ltd.",Financial Services,Banks - Regional,korea/175330_KS.csv,2000-01-04,2026-06-30,6622,original
+korea,Bank,316140.KS,Woori Financial Group Inc.,Financial Services,Banks - Regional,korea/316140_KS.csv,2019-02-21,2026-06-30,1803,original
+korea,Bank,323410.KS,KakaoBank Corp.,Financial Services,Banks - Regional,korea/323410_KS.csv,2021-08-06,2026-06-30,1193,audit
+malaysia,Bank,1015.KL,AMMB Holdings Berhad,Financial Services,Banks - Regional,malaysia/AMBANK_KL.csv,2000-01-03,2026-06-30,6617,recovered
+malaysia,Bank,1023.KL,CIMB Group Holdings Berhad,Financial Services,Banks - Regional,malaysia/CIMB_KL.csv,2000-01-03,2026-06-30,6617,recovered
+malaysia,Bank,1066.KL,RHB Bank Berhad,Financial Services,Banks - Regional,malaysia/RHBBANK_KL.csv,2000-01-03,2026-06-30,6617,recovered
+malaysia,Bank,1155.KL,Malayan Banking Berhad,Financial Services,Banks - Regional,malaysia/MAYBANK_KL.csv,2000-01-03,2026-06-30,6616,recovered
+malaysia,Insurance,1163.KL,Allianz Malaysia Berhad,Financial Services,Insurance - Diversified,malaysia/ALLIANZ_KL.csv,2000-01-03,2026-06-30,6616,recovered
+malaysia,Bank,1295.KL,Public Bank Berhad,Financial Services,Banks - Regional,malaysia/PBBANK_KL.csv,2000-01-03,2026-06-30,6617,recovered
+malaysia,Other Financial,1818.KL,Bursa Malaysia Berhad,Financial Services,Financial Data & Stock Exchanges,malaysia/BURSA_KL.csv,2005-03-18,2026-06-30,5263,recovered
+malaysia,Bank,2488.KL,Alliance Bank Malaysia Berhad,Financial Services,Banks - Regional,malaysia/2488_KL.csv,2000-01-03,2026-06-30,6616,audit
+malaysia,Bank,5185.KL,AFFIN Bank Berhad,Financial Services,Banks - Regional,malaysia/5185_KL.csv,2000-01-03,2026-06-30,6615,audit
+malaysia,Bank,5258.KL,Bank Islam Malaysia Berhad,Financial Services,Banks - Regional,malaysia/BIMB_KL.csv,2000-01-03,2026-06-30,6616,recovered
+malaysia,Bank,5819.KL,Hong Leong Bank Berhad,Financial Services,Banks - Regional,malaysia/HLBANK_KL.csv,2000-01-03,2026-06-30,6617,recovered
+malaysia,Insurance,6139.KL,Syarikat Takaful Malaysia Keluarga Berhad,Financial Services,Insurance - Specialty,malaysia/TAKAFUL_KL.csv,2000-01-03,2026-06-30,6617,recovered
+malaysia,Insurance,6459.KL,MNRB Holdings Berhad,Financial Services,Insurance - Reinsurance,malaysia/6459_KL.csv,2000-01-03,2026-06-30,6617,audit
+malaysia,Insurance,8621.KL,LPI Capital Bhd,Financial Services,Insurance - Property & Casualty,malaysia/LPI_KL.csv,2000-01-03,2026-06-30,6615,recovered
+mexico,Bank,BBAJIOO.MX,"Banco del Bajío, S.A., Institución de Banca Múltiple",Financial Services,Banks - Regional,mexico/BBAJIOO_MX.csv,2017-06-08,2026-06-29,2276,original
+mexico,Other Financial,BOLSAA.MX,"Bolsa Mexicana de Valores, S.A.B. de C.V.",Financial Services,Financial Data & Stock Exchanges,mexico/BOLSAA_MX.csv,2008-06-13,2026-06-29,4528,original
+mexico,Other Financial,FUNO11.MX,Fibra UNO,Real Estate,REIT - Diversified,mexico/FUNO11_MX.csv,2011-03-18,2026-06-29,3834,original
+mexico,Other Financial,GENTERA.MX,"Gentera, S.A.B. de C.V.",Financial Services,Credit Services,mexico/GENTERA_MX.csv,2010-12-30,2026-06-29,3889,original
+mexico,Bank,GFINBURO.MX,"Grupo Financiero Inbursa, S.A.B. de C.V.",Financial Services,Banks - Regional,mexico/GFINBURO_MX.csv,2000-01-03,2026-06-29,6719,original
+mexico,Bank,GFNORTEO.MX,"Grupo Financiero Banorte, S.A.B. de C.V.",Financial Services,Banks - Regional,mexico/GFNORTEO_MX.csv,2000-01-03,2026-06-29,6719,original
+mexico,Insurance,GNP.MX,"Grupo Nacional Provincial, S.A.B.",Financial Services,Insurance - Diversified,mexico/GNP_MX.csv,2000-01-20,2026-06-29,6706,original
+mexico,Non-Financial,PINFRA.MX,"Promotora y Operadora de Infraestructura, S. A. B. de C. V.",Industrials,Infrastructure Operations,mexico/PINFRA_MX.csv,2000-01-03,2026-06-29,6719,original
+mexico,Insurance,Q.MX,"Quálitas Controladora, S.A.B. de C.V.",Financial Services,Insurance - Property & Casualty,mexico/Q_MX.csv,2015-07-17,2026-06-29,2752,original
+mexico,Bank,RA.MX,Regional S.A.B. de C.V.,,,mexico/RA_MX.csv,2011-07-15,2026-06-29,3752,audit
+netherlands,Bank,ABN.AS,ABN AMRO Bank N.V.,Financial Services,Banks - Diversified,netherlands/ABN_AS.csv,2015-11-20,2026-06-30,2713,original
+netherlands,Insurance,AGN.AS,Aegon Ltd.,Financial Services,Insurance - Diversified,netherlands/AGN_AS.csv,2000-01-03,2026-06-30,6811,original
+netherlands,Insurance,ASRNL.AS,ASR Nederland N.V.,Financial Services,Insurance - Diversified,netherlands/ASRNL_AS.csv,2016-06-10,2026-06-30,2573,original
+netherlands,Non-Financial,EXO.AS,Exor N.V.,Industrials,Farm & Heavy Construction Machinery,netherlands/EXO_AS.csv,2022-08-12,2026-06-30,991,original
+netherlands,Other Financial,FLOW.AS,Flow Traders Ltd.,Financial Services,Capital Markets,netherlands/FLOW_AS.csv,2015-07-10,2026-06-30,2808,original
+netherlands,Bank,INGA.AS,ING Groep N.V.,Financial Services,Banks - Diversified,netherlands/INGA_AS.csv,2000-01-03,2026-06-30,6811,original
+netherlands,Insurance,NN.AS,NN Group N.V.,Financial Services,Insurance - Diversified,netherlands/NN_AS.csv,2014-07-02,2026-06-30,3069,original
+netherlands,Bank,VLK.AS,Van Lanschot Kempen NV,,,netherlands/VLK_AS.csv,2000-01-02,2026-06-29,6811,audit
+norway,Other Financial,ABG.OL,ABG Sundal Collier Holding ASA,Financial Services,Capital Markets,norway/ABG_OL.csv,2000-01-03,2026-06-30,6715,original
+norway,Non-Financial,AKER.OL,Aker ASA,Industrials,Conglomerates,norway/AKER_OL.csv,2000-01-03,2026-06-30,6715,original
+norway,Other Financial,B2I.OL,B2 Impact ASA,Financial Services,Credit Services,norway/B2I_OL.csv,2016-06-08,2026-06-30,2527,original
+norway,Bank,DNB.OL,DNB Bank ASA,Financial Services,Banks - Regional,norway/DNB_OL.csv,2000-01-03,2026-06-30,6715,original
+norway,Insurance,GJF.OL,Gjensidige Forsikring ASA,Financial Services,Insurance - Property & Casualty,norway/GJFG_OL.csv,2010-12-10,2026-06-30,3901,recovered
+norway,Bank,MING.OL,SpareBank 1 SMN,Financial Services,Banks - Regional,norway/MING_OL.csv,2000-01-03,2026-06-30,6714,original
+norway,Bank,MORG.OL,Sparebanken Moere,,,norway/MORG_OL.csv,2000-01-02,2026-06-29,6714,audit
+norway,Bank,NONG.OL,SpareBank 1 Nord-Norge,Financial Services,Banks - Regional,norway/NOFI_OL.csv,2003-01-02,2026-06-30,5931,recovered
+norway,Insurance,PROT.OL,Protector Forsikring ASA,Financial Services,Insurance - Specialty,norway/PROT_OL.csv,2007-05-25,2026-06-30,4794,original
+norway,Bank,SPOL.OL,SpareBank 1 Østlandet,Financial Services,Banks - Regional,norway/SPOL_OL.csv,2017-06-13,2026-06-30,2269,original
+norway,Insurance,STB.OL,Storebrand ASA,Financial Services,Financial Conglomerates,norway/STB_OL.csv,2000-01-03,2026-06-30,6715,original
+philippines,Bank,BDOUY,"BDO Unibank, Inc.",Financial Services,Banks - Regional,philippines/BDO_PS.csv,2014-11-06,2026-06-29,2926,recovered
+philippines,Non-Financial,BPI.PS,name_fetch_failed,,,philippines/BPI_PS.csv,2014-09-26,2015-10-28,23,original
+philippines,Non-Financial,MBT.PS,name_fetch_failed,,,philippines/MBT_PS.csv,2002-03-08,2015-10-02,3005,original
+philippines,Bank,MTPOY,Metropolitan Bank & Trust Company,Financial Services,Banks - Regional,philippines/MTPOY.csv,2013-09-12,2026-06-29,3217,audit
+philippines,Non-Financial,PNB.PS,name_fetch_failed,,,philippines/PNB_PS.csv,2002-07-31,2015-05-28,2893,original
+philippines,Non-Financial,RCB.PS,name_fetch_failed,,,philippines/RCB_PS.csv,2002-04-03,2015-10-28,3110,original
+philippines,Non-Financial,SECB.PS,name_fetch_failed,,,philippines/SECB_PS.csv,2000-01-03,2015-05-28,3662,original
+poland,Non-Financial,ALE.WA,Allegro.eu S.A.,Consumer Cyclical,Internet Retail,poland/ALE_WA.csv,2020-10-13,2026-06-30,1428,original
+poland,Bank,ALR.WA,Alior Bank SA,,,poland/ALR_WA.csv,2012-12-16,2026-06-29,3454,audit
+poland,Bank,BHW.WA,Bank Handlowy w Warszawie S.A.,Financial Services,Banks - Regional,poland/HAND_WA.csv,2000-01-03,2026-06-30,6811,recovered
+poland,Bank,BNP.WA,BNP Paribas Bank Polska S.A.,Financial Services,Banks - Regional,poland/BNPPL_WA.csv,2011-05-27,2026-06-30,3860,recovered
+poland,Bank,ING.WA,ING Bank Slaski SA,,,poland/ING_WA.csv,2000-01-02,2026-06-29,6811,audit
+poland,Bank,MBK.WA,mBank S.A.,Financial Services,Banks - Regional,poland/MBK_WA.csv,2000-01-03,2026-06-30,6811,original
+poland,Bank,MIL.WA,Bank Millennium S.A.,Financial Services,Banks - Regional,poland/MIL_WA.csv,2000-01-03,2026-06-30,6811,original
+poland,Bank,PEO.WA,Bank Polska Kasa Opieki S.A.,Financial Services,Banks - Regional,poland/PEO_WA.csv,2000-01-03,2026-06-30,6811,original
+poland,Bank,PKO.WA,Powszechna Kasa Oszczednosci Bank Polski Spólka Akcyjna,Financial Services,Banks - Regional,poland/PKO_WA.csv,2004-11-10,2026-06-30,5544,original
+poland,Insurance,PZU.WA,Powszechny Zaklad Ubezpieczen SA,Financial Services,Insurance - Property & Casualty,poland/PZU_WA.csv,2010-05-11,2026-06-30,4133,original
+poland,Bank,SAN.WA,"Banco Santander, S.A.",Financial Services,Banks - Diversified,poland/SAN_WA.csv,2019-05-16,2026-06-30,1796,original
+poland,Bank,SPL.WA,Santander Bank Polska SA,,,poland/SPL_WA.csv,2001-06-25,2026-06-28,6424,audit
+portugal,Bank,BCP.LS,"Banco Comercial Português, S.A.",Financial Services,Banks - Regional,portugal/BCP_LS.csv,2000-01-03,2026-06-30,6813,original
+portugal,Non-Financial,NOS.LS,"NOS, S.G.P.S., S.A.",Communication Services,Telecom Services,portugal/NOS_LS.csv,2000-01-03,2026-06-30,6813,original
+portugal,Non-Financial,SON.LS,"Sonae, SGPS, S.A.",Consumer Defensive,Grocery Stores,portugal/SON_LS.csv,2000-01-03,2026-06-30,6813,original
+saudi_arabia,Bank,1010.SR,Riyad Bank,Financial Services,Banks - Regional,saudi_arabia/1010_SR.csv,2012-04-01,2026-06-30,3546,original
+saudi_arabia,Bank,1020.SR,aljazira bank,Financial Services,Banks - Regional,saudi_arabia/1020_SR.csv,2010-03-04,2026-06-30,4014,original
+saudi_arabia,Bank,1030.SR,The Saudi Investment Bank,,,saudi_arabia/1030_SR.csv,2010-03-03,2026-06-30,4014,audit
+saudi_arabia,Bank,1050.SR,Banque Saudi Fransi,Financial Services,Banks - Regional,saudi_arabia/1050_SR.csv,2010-03-03,2026-06-30,4017,original
+saudi_arabia,Bank,1060.SR,Saudi Awwal Bank,,,saudi_arabia/1060_SR.csv,2010-03-04,2026-06-30,4011,audit
+saudi_arabia,Bank,1080.SR,Arab National Bank,Financial Services,Banks - Regional,saudi_arabia/1080_SR.csv,2010-03-03,2026-06-30,4014,original
+saudi_arabia,Bank,1120.SR,Al Rajhi Banking and Investment Corporation,Financial Services,Banks - Regional,saudi_arabia/1120_SR.csv,2010-03-03,2026-06-30,4049,original
+saudi_arabia,Bank,1140.SR,Bank Albilad,Financial Services,Banks - Regional,saudi_arabia/1140_SR.csv,2010-03-04,2026-06-30,4014,original
+saudi_arabia,Bank,1150.SR,Alinma Bank,Financial Services,Banks - Regional,saudi_arabia/1150_SR.csv,2010-03-03,2026-06-30,4049,original
+saudi_arabia,Bank,1180.SR,The Saudi National Bank,Financial Services,Banks - Regional,saudi_arabia/1180_SR.csv,2014-11-12,2026-06-30,2936,original
+saudi_arabia,Insurance,8010.SR,The Company for Cooperative Insurance,Financial Services,Insurance - Life,saudi_arabia/8010_SR.csv,2010-03-04,2026-06-30,4048,original
+saudi_arabia,Insurance,8020.SR,Malath Cooperative Insurance Company,,,saudi_arabia/8020_SR.csv,2010-03-03,2026-06-30,4014,audit
+saudi_arabia,Insurance,8030.SR,The Mediterranean and Gulf Insurance and Reinsurance Co. (MEDGULF),,,saudi_arabia/8030_SR.csv,2010-03-04,2026-06-30,4012,audit
+saudi_arabia,Insurance,8040.SR,Mutakamela Insurance Company (Allianz Saudi Fransi),,,saudi_arabia/8040_SR.csv,2010-03-03,2026-06-30,4052,audit
+saudi_arabia,Insurance,8050.SR,Salama Cooperative Insurance Company,,,saudi_arabia/8050_SR.csv,2010-03-04,2026-06-30,4047,audit
+saudi_arabia,Insurance,8060.SR,Walaa Cooperative Insurance Company,,,saudi_arabia/8060_SR.csv,2010-03-03,2026-06-30,4013,audit
+saudi_arabia,Insurance,8070.SR,Arabian Shield Cooperative Insurance Company,,,saudi_arabia/8070_SR.csv,2010-03-04,2026-06-30,4012,audit
+saudi_arabia,Insurance,8100.SR,Saudi Arabian Cooperative Insurance Company (SAICO),,,saudi_arabia/8100_SR.csv,2010-03-03,2026-06-30,4012,audit
+saudi_arabia,Insurance,8120.SR,Gulf Union Alahlia Cooperative Insurance Company,,,saudi_arabia/8120_SR.csv,2010-03-03,2026-06-30,4013,audit
+saudi_arabia,Insurance,8150.SR,Allied Cooperative Insurance Group (ACIG),,,saudi_arabia/8150_SR.csv,2010-03-04,2026-06-30,4012,audit
+saudi_arabia,Insurance,8160.SR,Arabia Insurance Cooperative Company,,,saudi_arabia/8160_SR.csv,2010-03-03,2026-06-30,4013,audit
+saudi_arabia,Insurance,8170.SR,Al-Etihad Cooperative Insurance Company,,,saudi_arabia/8170_SR.csv,2010-03-04,2026-06-30,4013,audit
+saudi_arabia,Insurance,8190.SR,United Cooperative Assurance Company,,,saudi_arabia/8190_SR.csv,2010-03-04,2026-06-30,4011,audit
+saudi_arabia,Insurance,8200.SR,Saudi Reinsurance Company,Financial Services,Insurance - Reinsurance,saudi_arabia/8200_SR.csv,2010-03-03,2026-06-30,4014,original
+saudi_arabia,Insurance,8210.SR,Bupa Arabia for Cooperative Insurance Company,Financial Services,Insurance - Specialty,saudi_arabia/8210_SR.csv,2010-03-04,2026-06-30,4014,original
+saudi_arabia,Insurance,8230.SR,Al-Rajhi Company for Cooperative Insurance,,,saudi_arabia/8230_SR.csv,2010-03-04,2026-06-30,4013,audit
+saudi_arabia,Insurance,8240.SR,CHUBB Arabia Cooperative Insurance Company,,,saudi_arabia/8240_SR.csv,2010-03-03,2026-06-30,4016,audit
+saudi_arabia,Insurance,8250.SR,Gulf Insurance Group (AXA Cooperative),,,saudi_arabia/8250_SR.csv,2010-03-04,2026-06-30,4012,audit
+saudi_arabia,Insurance,8260.SR,Gulf General Cooperative Insurance Company,,,saudi_arabia/8260_SR.csv,2010-03-03,2026-06-30,4013,audit
+saudi_arabia,Insurance,8300.SR,Wataniya Insurance Company,,,saudi_arabia/8300_SR.csv,2010-06-17,2026-06-30,3937,audit
+saudi_arabia,Insurance,8310.SR,Amana Cooperative Insurance Company,,,saudi_arabia/8310_SR.csv,2010-06-17,2026-06-30,3935,audit
+saudi_arabia,Insurance,8311.SR,Saudi Enaya Cooperative Insurance Company,,,saudi_arabia/8311_SR.csv,2012-04-02,2026-06-30,3553,audit
+singapore,Other Financial,A17U.SI,CapitaLand Ascendas REIT,Real Estate,REIT - Industrial,singapore/A17U_SI.csv,2005-09-30,2026-06-30,5215,original
+singapore,Other Financial,C09.SI,City Developments Limited,Real Estate,Real Estate - Development,singapore/C09_SI.csv,2000-01-03,2026-06-30,6707,original
+singapore,Other Financial,C38U.SI,CapitaLand Integrated Commercial Trust,Real Estate,REIT - Retail,singapore/C38U_SI.csv,2007-11-05,2026-06-30,4682,original
+singapore,Non-Financial,C52.SI,ComfortDelGro Corporation Limited,Industrials,Railroads,singapore/C52_SI.csv,2000-01-03,2026-06-30,6707,original
+singapore,Bank,D05.SI,DBS Group Holdings Ltd,Financial Services,Banks - Regional,singapore/D05_SI.csv,2000-01-03,2026-06-30,6707,original
+singapore,Insurance,G07.SI,Great Eastern Holdings Limited,Financial Services,Insurance - Life,singapore/G07_SI.csv,2000-05-23,2026-06-30,6606,original
+singapore,Other Financial,M44U.SI,Mapletree Logistics Trust,Real Estate,REIT - Industrial,singapore/M44U_SI.csv,2007-11-06,2026-06-30,4681,original
+singapore,Other Financial,N2IU.SI,Mapletree Pan Asia Commercial Trust,Real Estate,REIT - Office,singapore/N2IU_SI.csv,2011-04-27,2026-06-30,3810,original
+singapore,Bank,O39.SI,Oversea-Chinese Banking Corporation Limited,Financial Services,Banks - Regional,singapore/O39_SI.csv,2000-01-03,2026-06-30,6707,original
+singapore,Other Financial,S68.SI,Singapore Exchange Limited,Financial Services,Financial Data & Stock Exchanges,singapore/S68_SI.csv,2000-11-23,2026-06-30,6474,original
+singapore,Bank,U11.SI,United Overseas Bank Limited,Financial Services,Banks - Regional,singapore/U11_SI.csv,2000-01-03,2026-06-30,6707,original
+singapore,Non-Financial,VC2.SI,Olam Group Limited,Consumer Defensive,Food Distribution,singapore/VC2_SI.csv,2005-02-11,2026-06-30,5376,original
+singapore,Non-Financial,Z74.SI,Singapore Telecommunications Limited,Communication Services,Telecom Services,singapore/Z74_SI.csv,2004-11-05,2026-06-30,5443,original
+southafrica,Bank,ABG.JO,Absa Group Limited,Financial Services,Banks - Regional,southafrica/ABG_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Insurance,CLI.JO,Clientele Limited,,,southafrica/CLI_JO.csv,2000-01-04,2026-06-29,6779,audit
+southafrica,Other Financial,CML.JO,Coronation Fund Managers Limited,Financial Services,Asset Management,southafrica/CML_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Bank,CPI.JO,Capitec Bank Holdings Limited,Financial Services,Banks - Regional,southafrica/CPI_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Insurance,DSY.JO,Discovery Limited,Financial Services,Insurance - Life,southafrica/DSY_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Bank,FSR.JO,FirstRand Limited,Financial Services,Banks - Diversified,southafrica/FSR_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Non-Financial,HCI.JO,Hosken Consolidated Investments Limited,Industrials,Conglomerates,southafrica/HCI_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Bank,INL.JO,Investec Group,Financial Services,Banks - Regional,southafrica/INL_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Other Financial,INP.JO,Investec Group,Financial Services,Capital Markets,southafrica/INP_JO.csv,2002-07-22,2026-06-30,6116,original
+southafrica,Other Financial,JSE.JO,JSE Limited,Financial Services,Financial Data & Stock Exchanges,southafrica/JSE_JO.csv,2006-06-05,2026-06-30,5106,original
+southafrica,Non-Financial,KIO.JO,Kumba Iron Ore Limited,Basic Materials,Steel,southafrica/KIO_JO.csv,2006-11-28,2026-06-30,4980,original
+southafrica,Insurance,MTM.JO,Momentum Group Limited,,,southafrica/MTM_JO.csv,2000-01-04,2026-06-30,6780,audit
+southafrica,Bank,NED.JO,Nedbank Group Limited,Financial Services,Banks - Regional,southafrica/NED_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Other Financial,OMU.JO,Old Mutual Limited,Financial Services,Financial Conglomerates,southafrica/OMU_JO.csv,2018-06-27,2026-06-30,2001,original
+southafrica,Insurance,OUT.JO,OUTsurance Group Limited,,,southafrica/OUT_JO.csv,2000-05-25,2026-06-30,6678,audit
+southafrica,Bank,RMH.JO,RMB Holdings Limited,Financial Services,Banks - Regional,southafrica/RMH_JO.csv,2000-05-25,2026-06-29,6677,original
+southafrica,Bank,SBK.JO,Standard Bank Group Limited,Financial Services,Banks - Regional,southafrica/SBK_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Non-Financial,SLG.JO,Salungano Group Limited,Energy,Thermal Coal,southafrica/SLG_JO.csv,2005-07-26,2026-06-29,5329,original
+southafrica,Insurance,SLM.JO,Sanlam Limited,,,southafrica/SLM_JO.csv,2000-01-17,2026-06-30,6771,audit
+southafrica,Insurance,SNT.JO,Santam Ltd,Financial Services,Insurance - Specialty,southafrica/SNT_JO.csv,2000-01-04,2026-06-30,6780,original
+southafrica,Non-Financial,TKG.JO,Telkom SA SOC Ltd,Communication Services,Telecom Services,southafrica/TKG_JO.csv,2003-03-04,2026-06-30,5955,original
+spain,Bank,BBVA.MC,"Banco Bilbao Vizcaya Argentaria, S.A.",Financial Services,Banks - Diversified,spain/BBVA_MC.csv,2000-01-03,2026-06-30,6801,original
+spain,Bank,BKT.MC,"Bankinter, S.A.",Financial Services,Banks - Regional,spain/BKT_MC.csv,2000-01-03,2026-06-30,6801,original
+spain,Bank,CABK.MC,"CaixaBank, S.A.",Financial Services,Banks - Regional,spain/CABK_MC.csv,2007-10-10,2026-06-30,4782,original
+spain,Insurance,LDA.MC,Linea Directa Aseguradora,,,spain/LDA_MC.csv,2021-05-03,2026-06-29,1320,audit
+spain,Insurance,MAP.MC,"Mapfre, S.A.",Financial Services,Insurance - Diversified,spain/MAP_MC.csv,2001-09-17,2026-06-30,6356,original
+spain,Bank,SAB.MC,"Banco de Sabadell, S.A.",Financial Services,Banks - Diversified,spain/SAB_MC.csv,2000-01-03,2026-06-30,6801,original
+spain,Bank,SAN.MC,"Banco Santander, S.A.",Financial Services,Banks - Diversified,spain/SAN_MC.csv,2000-01-03,2026-06-30,6801,original
+spain,Bank,UNI.MC,"Unicaja Banco, S.A.",Financial Services,Banks - Regional,spain/UNI_MC.csv,2017-06-30,2026-06-30,2300,original
+spain,Non-Financial,VID.MC,"Vidrala, S.A.",Consumer Cyclical,Packaging & Containers,spain/VID_MC.csv,2000-01-03,2026-06-30,6801,original
+sweden,Bank,AZA.ST,Avanza Bank Holding AB,,,sweden/AZA_ST.csv,2000-01-02,2026-06-29,6720,audit
+sweden,Other Financial,EQT.ST,EQT AB (publ),Financial Services,Asset Management,sweden/EQT_ST.csv,2019-09-24,2026-06-30,1698,original
+sweden,Non-Financial,INDT.ST,Indutrade AB (publ),Industrials,Industrial Distribution,sweden/INDT_ST.csv,2005-10-05,2026-06-30,5218,original
+sweden,Other Financial,INVE-B.ST,Investor AB (publ),Financial Services,Asset Management,sweden/INVE_B_ST.csv,2000-01-03,2026-06-30,6720,original
+sweden,Other Financial,KINV-B.ST,Kinnevik AB,Financial Services,Asset Management,sweden/KINV_B_ST.csv,2000-01-03,2026-06-30,6720,original
+sweden,Non-Financial,LUND-B.ST,L E Lundbergföretagen AB (publ),Industrials,Conglomerates,sweden/LUND_B_ST.csv,2000-01-03,2026-06-30,6720,original
+sweden,Bank,NDA-SE.ST,Nordea Bank Abp,Financial Services,Banks - Regional,sweden/NDA_SE_ST.csv,2000-01-03,2026-06-30,6720,recovered
+sweden,Bank,NORION.ST,Norion Bank AB,,,sweden/NORION_ST.csv,2022-08-14,2026-06-29,972,audit
+sweden,Insurance,SAMPO.HE,Sampo Oyj,Financial Services,Insurance - Diversified,sweden/SAMPO_ST.csv,2000-01-03,2026-06-30,6722,recovered
+sweden,Bank,SEB-A.ST,Skandinaviska Enskilda Banken AB (publ),Financial Services,Banks - Regional,sweden/SEB_A_ST.csv,2000-01-03,2026-06-30,6720,original
+sweden,Bank,SHB-A.ST,Svenska Handelsbanken AB (publ),Financial Services,Banks - Diversified,sweden/SHB_A_ST.csv,2000-01-03,2026-06-30,6720,original
+sweden,Non-Financial,STOR-B.ST,Storskogen Group AB (publ),Industrials,Conglomerates,sweden/STOR_B_ST.csv,2021-10-06,2026-06-30,1187,original
+sweden,Bank,SWED-A.ST,Swedbank AB (publ),Financial Services,Banks - Regional,sweden/SWED_A_ST.csv,2000-01-03,2026-06-30,6720,original
+sweden,Non-Financial,TREL-B.ST,Trelleborg AB (publ),Industrials,Specialty Industrial Machinery,sweden/TREL_B_ST.csv,2000-01-03,2026-06-30,6720,original
+switzerland,Other Financial,BAER.SW,Julius Bär Gruppe AG,Financial Services,Asset Management,switzerland/BAER_SW.csv,2000-01-03,2026-06-30,6722,original
+switzerland,Bank,BCGE.SW,Banque Cantonale de Genève SA,Financial Services,Banks - Regional,switzerland/BCGE_SW.csv,2000-01-03,2026-06-30,6722,original
+switzerland,Bank,BCVN.SW,Banque Cantonale Vaudoise,Financial Services,Banks - Regional,switzerland/BCVN_SW.csv,2002-12-06,2026-06-30,5958,original
+switzerland,Bank,BEKN.SW,Berner Kantonalbank AG,,,switzerland/BEKN_SW.csv,2000-08-01,2026-06-29,6570,audit
+switzerland,Bank,BLKB.SW,Basellandschaftliche Kantonalbank,,,switzerland/BLKB_SW.csv,2000-01-02,2026-06-28,6721,audit
+switzerland,Bank,BSKP.SW,Basler Kantonalbank,Financial Services,Banks - Regional,switzerland/BSKP_SW.csv,2000-01-03,2026-06-30,6722,original
+switzerland,Bank,EFGN.SW,EFG International AG,Financial Services,Banks - Diversified,switzerland/EFGN_SW.csv,2005-10-07,2026-06-30,5218,original
+switzerland,Bank,GLKBN.SW,Glarner Kantonalbank,,,switzerland/GLKBN_SW.csv,2014-06-23,2026-06-29,3018,audit
+switzerland,Bank,GRKP.SW,Graubuendner Kantonalbank,,,switzerland/GRKP_SW.csv,2000-01-02,2026-06-29,6722,audit
+switzerland,Non-Financial,JFN.SW,Jungfraubahn Holding AG,Industrials,Railroads,switzerland/JFN_SW.csv,2000-01-03,2026-06-30,6721,original
+switzerland,Other Financial,LEON.SW,Leonteq AG,Financial Services,Asset Management,switzerland/LEON_SW.csv,2012-10-19,2026-06-30,3378,original
+switzerland,Bank,LLBN.SW,Liechtensteinische Landesbank Aktiengesellschaft,Financial Services,Banks - Regional,switzerland/LLBN_SW.csv,2000-01-03,2026-06-30,6722,original
+switzerland,Bank,LUKN.SW,Luzerner Kantonalbank AG,,,switzerland/LUKN_SW.csv,2001-03-11,2026-06-29,6412,audit
+switzerland,Other Financial,PGHN.SW,Partners Group Holding AG,Financial Services,Asset Management,switzerland/PGHN_SW.csv,2006-03-24,2026-06-30,5098,original
+switzerland,Bank,SGKN.SW,St. Galler Kantonalbank AG,,,switzerland/SGKN_SW.csv,2001-04-01,2026-06-29,6397,audit
+switzerland,Non-Financial,SGSN.SW,SGS SA,Industrials,Consulting Services,switzerland/SGSN_SW.csv,2000-01-03,2026-06-30,6722,original
+switzerland,Other Financial,SQN.SW,Swissquote Group Holding SA,Financial Services,Capital Markets,switzerland/SQN_SW.csv,2000-05-29,2026-06-30,6617,original
+switzerland,Insurance,SREN.SW,Swiss Re AG,Financial Services,Insurance - Reinsurance,switzerland/SRENH_SW.csv,2000-01-03,2026-06-30,6722,recovered
+switzerland,Bank,TKBP.SW,Thurgauer Kantonalbank,Financial Services,Banks - Regional,switzerland/TKBP_SW.csv,2014-05-02,2026-06-30,3053,original
+switzerland,Bank,UBSG.SW,UBS Group AG,Financial Services,Banks - Diversified,switzerland/UBSG_SW.csv,2000-01-03,2026-06-30,6722,recovered
+switzerland,Other Financial,VONN.SW,Vontobel Holding AG,Financial Services,Asset Management,switzerland/VONN_SW.csv,2001-06-11,2026-06-30,6347,original
+switzerland,Bank,VPBN.SW,VP Bank AG,,,switzerland/VPBN_SW.csv,2000-01-03,2026-06-29,6721,audit
+switzerland,Bank,ZUGER.SW,Zuger Kantonalbank,,,switzerland/ZUGER_SW.csv,2020-01-07,2026-06-29,1629,audit
+switzerland,Insurance,ZURN.SW,Zurich Insurance Group AG,Financial Services,Insurance - Diversified,switzerland/ZURN_SW.csv,2000-01-03,2026-06-30,6722,original
+taiwan,Bank,2801.TW,"Chang Hwa Commercial Bank, Ltd.",Financial Services,Banks - Regional,taiwan/2801_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2812.TW,"Taichung Commercial Bank Co., Ltd.",Financial Services,Banks - Regional,taiwan/2812_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Insurance,2816.TW,"Union Insurance Co., Ltd.",Financial Services,Insurance - Diversified,taiwan/2816_TW.csv,2000-01-04,2026-06-30,6585,audit
+taiwan,Insurance,2832.TW,"Taiwan Fire & Marine Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,taiwan/2832_TW.csv,2000-01-04,2026-06-30,6584,audit
+taiwan,Bank,2834.TW,"Taiwan Business Bank, Ltd.",Financial Services,Banks - Regional,taiwan/2834_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2836.TW,"Bank of Kaohsiung Co., Ltd.",Financial Services,Banks - Regional,taiwan/2836_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2838.TW,Union Bank of Taiwan,Financial Services,Banks - Regional,taiwan/2838_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2845.TW,Far Eastern International Bank Ltd.,Financial Services,Banks - Regional,taiwan/2845_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2849.TW,"EnTie Commercial Bank Co., Ltd.",Financial Services,Banks - Regional,taiwan/2849_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Insurance,2850.TW,"Shinkong Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,taiwan/2850_TW.csv,2000-05-23,2026-06-30,6485,original
+taiwan,Insurance,2851.TW,Central Reinsurance Corporation,Financial Services,Insurance - Reinsurance,taiwan/2851_TW.csv,2000-07-10,2026-06-30,6451,original
+taiwan,Insurance,2852.TW,"The First Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,taiwan/2852_TW.csv,2000-11-30,2026-06-30,6348,original
+taiwan,Other Financial,2855.TW,President Securities Corporation,Financial Services,Capital Markets,taiwan/2855_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2880.TW,"Hua Nan Financial Holdings Co., Ltd.",Financial Services,Banks - Regional,taiwan/2880_TW.csv,2001-12-20,2026-06-30,6073,audit
+taiwan,Insurance,2881.TW,"Fubon Financial Holding Co., Ltd.",Financial Services,Insurance - Life,taiwan/2881_TW.csv,2001-12-20,2026-06-30,6073,original
+taiwan,Insurance,2882.TW,"Cathay Financial Holding Co., Ltd.",Financial Services,Insurance - Life,taiwan/2882_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Insurance,2883.TW,"KGI Financial Holding Co., Ltd.",Financial Services,Insurance - Life,taiwan/2883_TW.csv,2001-12-31,2026-06-30,6066,original
+taiwan,Bank,2884.TW,"E.SUN Financial Holding Company, Ltd.",Financial Services,Banks - Regional,taiwan/2884_TW.csv,2002-01-29,2026-06-30,6045,original
+taiwan,Other Financial,2885.TW,"Yuanta Financial Holding Co., Ltd.",Financial Services,Financial Conglomerates,taiwan/2885_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2886.TW,"Mega Financial Holding Co., Ltd.",Financial Services,Banks - Regional,taiwan/2886_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2887.TW,"TS Financial Holding Co., Ltd.",Financial Services,Banks - Regional,taiwan/2887_TW.csv,2002-02-19,2026-06-30,6030,original
+taiwan,Other Financial,2889.TW,"IBF Financial Holdings Co., Ltd.",Financial Services,Capital Markets,taiwan/2889_TW.csv,2002-03-26,2026-06-30,6005,original
+taiwan,Bank,2890.TW,SinoPac Financial Holdings Company Limited,Financial Services,Banks - Regional,taiwan/2890_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Bank,2891.TW,"CTBC Financial Holding Co., Ltd.",Financial Services,Banks - Regional,taiwan/2891_TW.csv,2002-05-17,2026-06-30,5967,original
+taiwan,Bank,2892.TW,"First Financial Holding Co., Ltd.",Financial Services,Banks - Regional,taiwan/2892_TW.csv,2003-01-03,2026-06-30,5802,original
+taiwan,Other Financial,5864.TWO,"Concord International Securities Co., Ltd",Financial Services,Capital Markets,taiwan/5864_TW.csv,2012-06-20,2026-06-30,3421,recovered
+taiwan,Bank,5876.TW,"The Shanghai Commercial & Savings Bank, Ltd.",Financial Services,Banks - Regional,taiwan/5876_TW.csv,2014-09-25,2026-06-30,2860,original
+taiwan,Bank,5880.TW,"Taiwan Cooperative Financial Holding Co., Ltd.",Financial Services,Banks - Regional,taiwan/5880_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Other Financial,6005.TW,Capital Securities Corporation,Financial Services,Capital Markets,taiwan/6005_TW.csv,2000-01-04,2026-06-30,6585,original
+taiwan,Other Financial,6015.TWO,"Horizon Securities Co., Ltd.",Financial Services,Capital Markets,taiwan/6015_TW.csv,2007-12-31,2026-06-30,4529,recovered
+taiwan,Other Financial,6016.TWO,"Concord Securities Co., Ltd.",Financial Services,Capital Markets,taiwan/6016_TW.csv,2007-12-31,2026-06-30,4529,recovered
+thailand,Bank,BAY.BK,Bank of Ayudhya Public Company Limited,Financial Services,Banks - Regional,thailand/BAY_BK.csv,2000-01-04,2026-06-30,6563,original
+thailand,Bank,BBL.BK,Bangkok Bank Public Company Limited,Financial Services,Banks - Regional,thailand/BBL_BK.csv,2000-01-04,2026-06-30,6563,original
+thailand,Insurance,BLA.BK,Bangkok Life Assurance Public Company Limited,Financial Services,Insurance - Life,thailand/BLA_BK.csv,2009-09-25,2026-06-30,4083,original
+thailand,Bank,CIMBT.BK,CIMB Thai Bank Public Company Limited,Financial Services,Banks - Regional,thailand/CIMBT_BK.csv,2006-08-07,2026-06-29,4859,original
+thailand,Bank,KBANK.BK,Kasikornbank Public Company Limited,Financial Services,Banks - Regional,thailand/KBANK_BK.csv,2000-01-04,2026-06-30,6563,original
+thailand,Bank,KKP.BK,Kiatnakin Phatra Bank Public Company Limited,Financial Services,Banks - Regional,thailand/KKP_BK.csv,2000-01-04,2026-06-30,6563,original
+thailand,Bank,KTB.BK,Krung Thai Bank Public Company Limited,Financial Services,Banks - Regional,thailand/KTB_BK.csv,2000-01-04,2026-06-30,6563,original
+thailand,Bank,SCB.BK,SCB X Public Company Limited,Financial Services,Banks - Regional,thailand/SCB_BK.csv,2022-04-20,2026-06-30,1016,original
+thailand,Other Financial,TCAP.BK,Thanachart Capital Public Company Limited,Financial Services,Credit Services,thailand/TCAP_BK.csv,2000-01-04,2026-06-30,6563,original
+thailand,Insurance,THRE.BK,Thai Reinsurance Public Company Limited,Financial Services,Insurance - Reinsurance,thailand/THRE_BK.csv,2000-01-04,2026-06-30,6563,audit
+thailand,Insurance,THREL.BK,Thaire Life Assurance Public Company Limited,Financial Services,Insurance - Reinsurance,thailand/THREL_BK.csv,2013-10-09,2026-06-30,3094,original
+thailand,Insurance,TIPH.BK,Dhipaya Group Holdings Public Company Limited,Financial Services,Insurance - Diversified,thailand/TIPH_BK.csv,2021-09-07,2026-06-30,1169,audit
+thailand,Bank,TISCO.BK,TISCO Financial Group Public Company Limited,Financial Services,Banks - Regional,thailand/TISCO_BK.csv,2000-01-04,2026-06-30,6563,original
+thailand,Insurance,TQM.BK,TQM Alpha Public Company Limited,Financial Services,Insurance Brokers,thailand/TQM_BK.csv,2018-12-20,2026-06-30,1826,audit
+thailand,Bank,TTB.BK,TMBThanachart Bank Public Company Limited,Financial Services,Banks - Regional,thailand/TMB_BK.csv,2000-01-04,2026-06-30,6563,recovered
+turkey,Insurance,AGESA.IS,Agesa Hayat ve Emeklilik,,,turkey/AGESA_IS.csv,2014-11-12,2026-06-29,2964,audit
+turkey,Bank,AKBNK.IS,Akbank T.A.S.,Financial Services,Banks - Regional,turkey/AKBNK_IS.csv,2000-05-10,2026-06-30,6721,original
+turkey,Insurance,AKGRT.IS,Aksigorta A.S.,Financial Services,Insurance - Diversified,turkey/AKGRT_IS.csv,2000-05-10,2026-06-30,6721,original
+turkey,Bank,ALBRK.IS,Albaraka Türk Katilim Bankasi A.S.,Financial Services,Banks - Regional,turkey/ALBRK_IS.csv,2007-06-29,2026-06-30,4865,original
+turkey,Insurance,ANSGR.IS,Anadolu Anonim Türk Sigorta Sirketi,Financial Services,Insurance - Diversified,turkey/ANSGR_IS.csv,2000-05-10,2026-06-30,6722,original
+turkey,Bank,GARAN.IS,Turkiye Garanti Bankasi A.S.,Financial Services,Banks - Regional,turkey/GARAN_IS.csv,2000-05-10,2026-06-30,6721,original
+turkey,Bank,HALKB.IS,Türkiye Halk Bankasi A.S.,Financial Services,Banks - Regional,turkey/HALKB_IS.csv,2007-05-11,2026-06-30,4900,original
+turkey,Bank,ISCTR.IS,Türkiye Is Bankasi A.S.,Financial Services,Banks - Regional,turkey/ISCTR_IS.csv,2007-12-31,2026-06-30,4738,original
+turkey,Insurance,RAYSG.IS,Ray Sigorta Anonim Sirketi,Financial Services,Insurance - Diversified,turkey/RAYSG_IS.csv,2000-05-10,2026-06-30,6721,original
+turkey,Bank,SKBNK.IS,Sekerbank TAS,,,turkey/SKBNK_IS.csv,2000-05-09,2026-06-29,6721,audit
+turkey,Non-Financial,TRCAS.IS,Turcas Holding A.S.,Utilities,Utilities - Independent Power Producers,turkey/TRCAS_IS.csv,2000-05-10,2026-06-30,6721,original
+turkey,Bank,TSKB.IS,Türkiye Sinai Kalkinma Bankasi A.S.,Financial Services,Banks - Regional,turkey/TSKB_IS.csv,2000-05-10,2026-06-30,6721,original
+turkey,Insurance,TURSG.IS,Türkiye Sigorta A.S.,Financial Services,Insurance - Property & Casualty,turkey/TURSG_IS.csv,2000-05-10,2026-06-30,6725,original
+turkey,Bank,VAKBN.IS,Türkiye Vakiflar Bankasi Türk Anonim Ortakligi,Financial Services,Banks - Regional,turkey/VAKBN_IS.csv,2005-11-21,2026-06-30,5278,original
+turkey,Bank,YKBNK.IS,Yapi ve Kredi Bankasi A.S.,Financial Services,Banks - Regional,turkey/YKBNK_IS.csv,2000-05-10,2026-06-30,6721,original
+uk,Other Financial,ABDN.L,Aberdeen Group Plc,Financial Services,Asset Management,uk/ABDN_L.csv,2006-07-10,2026-06-30,5047,original
+uk,Insurance,ADM.L,Admiral Group plc,Financial Services,Insurance - Property & Casualty,uk/ADM_L.csv,2004-09-23,2026-06-30,5509,original
+uk,Bank,AIBG.L,AIB Group plc,,,uk/AIBG_L.csv,2000-05-14,2026-06-29,6647,audit
+uk,Other Financial,ASHM.L,Ashmore Group Plc,Financial Services,Asset Management,uk/ASHM_L.csv,2006-10-12,2026-06-30,4980,original
+uk,Insurance,AV.L,Aviva plc,Financial Services,Insurance - Diversified,uk/AV_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Bank,BARC.L,Barclays PLC,Financial Services,Banks - Diversified,uk/BARC_L.csv,2000-01-03,2026-06-30,6741,original
+uk,Insurance,BEZ.L,Beazley plc,Financial Services,Insurance - Specialty,uk/BEZ_L.csv,2002-11-12,2026-06-30,5996,original
+uk,Bank,BGEO.L,Lion Finance Group PLC,Financial Services,Banks - Regional,uk/BGEO_L.csv,2006-11-24,2026-06-30,4687,original
+uk,Bank,CBG.L,Close Brothers Group plc,Financial Services,Banks - Regional,uk/CBG_L.csv,2000-01-03,2026-06-30,6741,original
+uk,Insurance,CSN.L,Chesnara plc,,,uk/CSN_L.csv,2004-05-19,2026-06-29,5599,audit
+uk,Other Financial,EMG.L,Man Group Plc,Financial Services,Asset Management,uk/EMG_L.csv,2000-01-03,2026-06-30,6742,recovered
+uk,Non-Financial,FCIT.L,F&C Investment Trust Ord,,,uk/FCIT_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Bank,HSBA.L,HSBC Holdings plc,Financial Services,Banks - Diversified,uk/HSBA_L.csv,2000-01-03,2026-06-30,6741,original
+uk,Insurance,HSX.L,Hiscox Ltd,Financial Services,Insurance - Property & Casualty,uk/HSX_L.csv,2000-01-04,2026-06-30,6741,original
+uk,Other Financial,ICG.L,ICG plc,Financial Services,Asset Management,uk/ICG_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Non-Financial,IHG.L,InterContinental Hotels Group PLC,Consumer Cyclical,Lodging,uk/IHG_L.csv,2003-03-31,2026-06-30,5897,recovered
+uk,Other Financial,III.L,3i Group Ord,Financial Services,Asset Management,uk/III_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Bank,INVP.L,Investec plc,,,uk/INVP_L.csv,2002-07-21,2026-06-29,6077,audit
+uk,Other Financial,IPO.L,IP Group Plc,Financial Services,Asset Management,uk/IPO_L.csv,2003-10-15,2026-06-30,5755,original
+uk,Insurance,LGEN.L,Legal & General Group Plc,Financial Services,Asset Management,uk/LGEN_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Bank,LLOY.L,Lloyds Banking Group plc,Financial Services,Banks - Regional,uk/LLOY_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Other Financial,LMP.L,LondonMetric Property Plc,Real Estate,REIT - Industrial,uk/LMP_L.csv,2007-11-07,2026-06-30,4709,original
+uk,Other Financial,LSEG.L,London Stock Exchange Group plc,Financial Services,Financial Data & Stock Exchanges,uk/LSEG_L.csv,2001-07-20,2026-06-30,6338,original
+uk,Other Financial,MNG.L,M&G plc,Financial Services,Asset Management,uk/MNG_L.csv,2019-10-21,2026-06-30,1689,original
+uk,Bank,MTRO.L,Metro Bank Holdings PLC,Financial Services,Banks - Regional,uk/MTRO_L.csv,2016-03-07,2026-06-30,2605,original
+uk,Other Financial,NESF.L,NextEnergy Solar Fund Limited,Financial Services,Asset Management,uk/NESF_L.csv,2014-04-25,2026-06-30,3077,original
+uk,Bank,NWG.L,NatWest Group plc,Financial Services,Banks - Regional,uk/NWG_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Bank,OSB.L,OSB Group Plc,,,uk/OSB_L.csv,2014-06-04,2026-06-29,3050,audit
+uk,Bank,PAG.L,Paragon Banking Group PLC,Financial Services,Mortgage Finance,uk/PAG_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Insurance,PRU.L,Prudential plc,Financial Services,Insurance - Life,uk/PRU_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Non-Financial,PSN.L,Persimmon Plc,Consumer Cyclical,Residential Construction,uk/PSN_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Other Financial,QLT.L,Quilter plc,Financial Services,Asset Management,uk/QLT_L.csv,2018-06-25,2026-06-30,2025,original
+uk,Insurance,SBRE.L,Sabre Insurance Group plc,,,uk/SBRE_L.csv,2017-12-06,2026-06-29,2161,audit
+uk,Other Financial,SDR.L,Schroders plc,Financial Services,Asset Management,uk/SDR_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Bank,STAN.L,Standard Chartered PLC,Financial Services,Banks - Diversified,uk/STAN_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Other Financial,STJ.L,St. James's Place plc,Financial Services,Asset Management,uk/STJ_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Bank,TBCG.L,TBC Bank Group PLC,Financial Services,Banks - Regional,uk/TBCG_L.csv,2016-08-10,2026-06-30,2497,original
+uk,Non-Financial,TW.L,Taylor Wimpey plc,Consumer Cyclical,Residential Construction,uk/TW_L.csv,2000-01-03,2026-06-30,6742,original
+uk,Bank,VANQ.L,Vanquis Banking Group plc,Financial Services,Banks - Regional,uk/VANQ_L.csv,2000-01-03,2026-06-30,6742,original
+us,Bank,ABCB,Ameris Bancorp,Financial Services,Banks - Regional,us/ABCB.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,ACGL,Arch Capital Group Ltd.,Financial Services,Insurance - Reinsurance,us/ACGL.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,ACT,"Enact Holdings, Inc.",Financial Services,Insurance - Specialty,us/ACT.csv,2021-09-16,2026-06-29,1200,audit
+us,Insurance,AFG,"American Financial Group, Inc.",Financial Services,Insurance - Property & Casualty,us/AFG.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,AFL,Aflac Incorporated,Financial Services,Insurance - Life,us/AFL.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,AIG,"American International Group, Inc.",Financial Services,Insurance - Diversified,us/AIG.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,AIZ,"Assurant, Inc.",Financial Services,Insurance - Property & Casualty,us/AIZ.csv,2004-02-05,2026-06-29,5634,original
+us,Insurance,AJG,Arthur J. Gallagher & Co.,Financial Services,Insurance Brokers,us/AJG.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,ALL,The Allstate Corporation,Financial Services,Insurance - Property & Casualty,us/ALL.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,ALLY,Ally Financial Inc.,Financial Services,Credit Services,us/ALLY.csv,2014-01-28,2026-06-29,3123,original
+us,Other Financial,AMG,"Affiliated Managers Group, Inc.",Financial Services,Asset Management,us/AMG.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,AMP,"Ameriprise Financial, Inc.",Financial Services,Asset Management,us/AMP.csv,2005-09-15,2026-06-29,5228,original
+us,Insurance,AMSF,"AMERISAFE, Inc.",Financial Services,Insurance - Property & Casualty,us/AMSF.csv,2005-11-18,2026-06-29,5182,audit
+us,Insurance,AON,Aon plc,Financial Services,Insurance Brokers,us/AON.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,APAM,Artisan Partners Asset Management Inc.,Financial Services,Asset Management,us/APAM.csv,2013-03-07,2026-06-29,3348,original
+us,Other Financial,APO,"Apollo Global Management, Inc.",Financial Services,Asset Management,us/APO.csv,2011-03-30,2026-06-29,3834,original
+us,Other Financial,ARES,Ares Management Corporation,Financial Services,Asset Management,us/ARES.csv,2014-05-02,2026-06-29,3057,original
+us,Bank,ASB,Associated Banc-Corp,Financial Services,Banks - Regional,us/ASB.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,AUB,Atlantic Union Bankshares Corporation,Financial Services,Banks - Regional,us/AUB.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,AX,"Axos Financial, Inc.",Financial Services,Banks - Regional,us/AX.csv,2005-03-16,2026-06-29,5355,audit
+us,Other Financial,AXP,American Express Company,Financial Services,Credit Services,us/AXP.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,AXS,AXIS Capital Holdings Limited,Financial Services,Insurance - Specialty,us/AXS.csv,2003-07-01,2026-06-29,5785,original
+us,Bank,BAC,Bank of America Corporation,Financial Services,Banks - Diversified,us/BAC.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,BANC,"Banc of California, Inc.",Financial Services,Banks - Regional,us/BANC.csv,2002-08-23,2026-06-29,5999,audit
+us,Bank,BANF,BancFirst Corporation,Financial Services,Banks - Regional,us/BANF.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,BCAL,California BanCorp,Financial Services,Banks - Regional,us/BCAL.csv,2005-11-10,2026-06-29,5188,audit
+us,Other Financial,BEN,"Franklin Resources, Inc.",Financial Services,Asset Management,us/BEN.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,BHF,"Brighthouse Financial, Inc.",Financial Services,Insurance - Life,us/BHF.csv,2017-07-17,2026-06-29,2250,audit
+us,Bank,BK,Bank of New York Mellon Corp,Financial Services,Banks - Diversified,us/BK.csv,2000-01-03,2026-06-26,6660,original
+us,Bank,BKU,"BankUnited, Inc.",Financial Services,Banks - Regional,us/BKU.csv,2011-01-28,2026-06-29,3876,audit
+us,Other Financial,BLK,"BlackRock, Inc.",Financial Services,Asset Management,us/BLK.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,BOH,Bank of Hawaii Corporation,Financial Services,Banks - Regional,us/BOH.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,BOKF,BOK Financial Corporation,Financial Services,Banks - Regional,us/BOKF.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,BPOP,"Popular, Inc.",Financial Services,Banks - Regional,us/BPOP.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,BRK-B,Berkshire Hathaway Inc.,Financial Services,Insurance - Diversified,us/BRK_B.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,BRO,"Brown & Brown, Inc.",Financial Services,Insurance Brokers,us/BRO.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,BSRR,Sierra Bancorp,Financial Services,Banks - Regional,us/BSRR.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,BUSE,First Busey Corporation,Financial Services,Banks - Regional,us/BUSE.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,BX,Blackstone Inc.,Financial Services,Asset Management,us/BX.csv,2007-06-22,2026-06-29,4784,original
+us,Bank,BY,"Byline Bancorp, Inc.",Financial Services,Banks - Regional,us/BY.csv,2017-06-30,2026-06-29,2260,audit
+us,Bank,C,Citigroup Inc.,Financial Services,Banks - Diversified,us/C.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,CAC,Camden National Corporation,Financial Services,Banks - Regional,us/CAC.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,CARE,"Carter Bankshares, Inc.",Financial Services,Banks - Regional,us/CARE.csv,2007-03-15,2026-06-29,4853,audit
+us,Bank,CASH,"Pathward Financial, Inc.",Financial Services,Banks - Regional,us/CASH.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,CATY,Cathay General Bancorp,Financial Services,Banks - Regional,us/CATY.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,CB,Chubb Limited,Financial Services,Insurance - Property & Casualty,us/CB.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,CBOE,"Cboe Global Markets, Inc.",Financial Services,Financial Data & Stock Exchanges,us/CBOE.csv,2010-06-15,2026-06-29,4034,original
+us,Bank,CBSH,"Commerce Bancshares, Inc.",Financial Services,Banks - Regional,us/CBSH.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,CCB,Coastal Financial Corporation,Financial Services,Banks - Regional,us/CCB.csv,2018-07-19,2026-06-29,1996,audit
+us,Bank,CCBG,"Capital City Bank Group, Inc.",Financial Services,Banks - Regional,us/CCBG.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,CFFN,"Capitol Federal Financial, Inc.",Financial Services,Banks - Regional,us/CFFN.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,CFG,"Citizens Financial Group, Inc.",Financial Services,Banks - Regional,us/CFG.csv,2014-09-24,2026-06-29,2957,original
+us,Bank,CFR,"Cullen/Frost Bankers, Inc.",Financial Services,Banks - Regional,us/CFR.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,CG,The Carlyle Group Inc.,Financial Services,Asset Management,us/CG.csv,2012-05-03,2026-06-29,3558,original
+us,Bank,CHCO,City Holding Company,Financial Services,Banks - Regional,us/CHCO.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,CINF,Cincinnati Financial Corporation,Financial Services,Insurance - Property & Casualty,us/CINF.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,CME,CME Group Inc.,Financial Services,Financial Data & Stock Exchanges,us/CME.csv,2002-12-06,2026-06-29,5926,original
+us,Insurance,CNA,CNA Financial Corporation,Financial Services,Insurance - Property & Casualty,us/CNA.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,CNO,"CNO Financial Group, Inc.",Financial Services,Insurance - Life,us/CNO.csv,2003-09-10,2026-06-29,5736,audit
+us,Other Financial,COF,Capital One Financial Corporation,Financial Services,Credit Services,us/COF.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,COLB,"Columbia Banking System, Inc.",Financial Services,Banks - Regional,us/COLB.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,CUBI,"Customers Bancorp, Inc.",Financial Services,Banks - Regional,us/CUBI.csv,2012-03-14,2026-06-29,3593,audit
+us,Bank,CVBF,CVB Financial Corp.,Financial Services,Banks - Regional,us/CVBF.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,DCOM,"Dime Commercial Bancshares, Inc.",Financial Services,Banks - Regional,us/DCOM.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,DGICA,Donegal Group Inc.,Financial Services,Insurance - Property & Casualty,us/DGICA.csv,2003-07-03,2026-06-29,5783,audit
+us,Insurance,DGICB,Donegal Group Inc.,Financial Services,Insurance - Property & Casualty,us/DGICB.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,EBC,"Eastern Bankshares, Inc.",Financial Services,Banks - Regional,us/EBC.csv,2020-10-15,2026-06-29,1431,audit
+us,Bank,EFSC,Enterprise Financial Services Corp,Financial Services,Banks - Regional,us/EFSC.csv,2003-07-15,2026-06-29,5776,audit
+us,Insurance,EG,"Everest Group, Ltd.",Financial Services,Insurance - Reinsurance,us/RE.csv,2000-01-03,2026-06-29,6661,recovered
+us,Bank,EGBN,"Eagle Bancorp, Inc.",Financial Services,Banks - Regional,us/EGBN.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,EIG,"Employers Holdings, Inc.",Financial Services,Insurance - Property & Casualty,us/EIG.csv,2007-01-31,2026-06-29,4883,audit
+us,Insurance,ERIE,Erie Indemnity Company,Financial Services,Insurance Brokers,us/ERIE.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,ESNT,Essent Group Ltd.,Financial Services,Insurance - Specialty,us/ESNT.csv,2013-10-31,2026-06-29,3182,audit
+us,Other Financial,EVR,Evercore Inc.,Financial Services,Capital Markets,us/EVR.csv,2006-08-14,2026-06-29,4999,original
+us,Bank,EWBC,"East West Bancorp, Inc.",Financial Services,Banks - Regional,us/EWBC.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,FAF,First American Financial Corporation,Financial Services,Insurance - Specialty,us/FAF.csv,2010-05-28,2026-06-29,4045,audit
+us,Bank,FBIZ,"First Business Financial Services, Inc.",Financial Services,Banks - Regional,us/FBIZ.csv,2005-11-09,2026-06-29,5189,audit
+us,Bank,FBK,FB Financial Corporation,Financial Services,Banks - Regional,us/FBK.csv,2016-09-16,2026-06-29,2458,audit
+us,Bank,FCF,First Commonwealth Financial Corporation,Financial Services,Banks - Regional,us/FCF.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FCNCA,"First Citizens BancShares, Inc.",Financial Services,Banks - Regional,us/FCNCA.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FFBC,First Financial Bancorp.,Financial Services,Banks - Regional,us/FFBC.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FFIN,"First Financial Bankshares, Inc.",Financial Services,Banks - Regional,us/FFIN.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FHB,"First Hawaiian, Inc.",Financial Services,Banks - Regional,us/FHB.csv,2016-08-05,2026-06-29,2487,audit
+us,Bank,FHN,First Horizon Corporation,Financial Services,Banks - Regional,us/FHN.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FIBK,"First Interstate BancSystem, Inc.",Financial Services,Banks - Regional,us/FIBK.csv,2010-03-24,2026-06-29,4091,audit
+us,Non-Financial,FIS,"Fidelity National Information Services, Inc.",Technology,Information Technology Services,us/FIS.csv,2001-06-20,2026-06-29,6292,original
+us,Bank,FISI,"Financial Institutions, Inc.",Financial Services,Banks - Regional,us/FISI.csv,2000-01-03,2026-06-29,6661,audit
+us,Non-Financial,FISV,"Fiserv, Inc.",,,us/FISV.csv,2000-01-03,2026-06-29,6660,original
+us,Bank,FITB,Fifth Third Bancorp,Financial Services,Banks - Regional,us/FITB.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,FLG,"Flagstar Bank, National Association",Financial Services,Banks - Regional,us/FLG.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FMNB,Farmers National Banc Corp.,Financial Services,Banks - Regional,us/FMNB.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FNB,F.N.B. Corporation,Financial Services,Banks - Regional,us/FNB.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,FNF,"Fidelity National Financial, Inc.",Financial Services,Insurance - Specialty,us/FNF.csv,2005-10-14,2026-06-29,5207,audit
+us,Bank,FRME,First Merchants Corporation,Financial Services,Banks - Regional,us/FRME.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FULT,Fulton Financial Corporation,Financial Services,Banks - Regional,us/FULT.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,FVCB,"FVCBankcorp, Inc.",Financial Services,Banks - Regional,us/FVCB.csv,2015-05-06,2026-06-29,2803,audit
+us,Bank,GBCI,"Glacier Bancorp, Inc.",Financial Services,Banks - Regional,us/GBCI.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,GBLI,"Global Indemnity Group, LLC",Financial Services,Insurance - Property & Casualty,us/GBLI.csv,2003-12-16,2026-06-29,5668,audit
+us,Insurance,GL,Globe Life Inc.,Financial Services,Insurance - Life,us/GL.csv,2000-01-03,2026-06-29,6661,original
+us,Non-Financial,GPN,Global Payments Inc.,Industrials,Specialty Business Services,us/GPN.csv,2001-01-16,2026-06-29,6400,original
+us,Other Financial,GS,"The Goldman Sachs Group, Inc.",Financial Services,Capital Markets,us/GS.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,GSBC,"Great Southern Bancorp, Inc.",Financial Services,Banks - Regional,us/GSBC.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,HBAN,Huntington Bancshares Incorporated,Financial Services,Banks - Regional,us/HBAN.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,HBT,"HBT Financial, Inc.",Financial Services,Banks - Regional,us/HBT.csv,2019-10-11,2026-06-29,1686,audit
+us,Insurance,HCI,"HCI Group, Inc.",Financial Services,Insurance - Property & Casualty,us/HCI.csv,2008-09-15,2026-06-29,4474,audit
+us,Bank,HIFS,Hingham Institution for Savings,Financial Services,Banks - Regional,us/HIFS.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,HIG,"The Hartford Insurance Group, Inc.",Financial Services,Insurance - Diversified,us/HIG.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,HMN,Horace Mann Educators Corporation,Financial Services,Insurance - Property & Casualty,us/HMN.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,HOMB,"Home BancShares, Inc.",Financial Services,Banks - Regional,us/HOMB.csv,2006-06-23,2026-06-29,5034,audit
+us,Bank,HOPE,"Hope Bancorp, Inc.",Financial Services,Banks - Regional,us/HOPE.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,HRTG,"Heritage Insurance Holdings, Inc.",Financial Services,Insurance - Property & Casualty,us/HRTG.csv,2014-05-23,2026-06-29,3042,audit
+us,Bank,HTH,Hilltop Holdings Inc.,Financial Services,Banks - Regional,us/HTH.csv,2004-02-19,2026-06-29,5625,audit
+us,Bank,HWC,Hancock Whitney Corporation,Financial Services,Banks - Regional,us/HWC.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,IBKR,"Interactive Brokers Group, Inc.",Financial Services,Capital Markets,us/IBKR.csv,2007-05-04,2026-06-29,4818,original
+us,Bank,IBOC,International Bancshares Corporation,Financial Services,Banks - Regional,us/IBOC.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,ICE,"Intercontinental Exchange, Inc.",Financial Services,Financial Data & Stock Exchanges,us/ICE.csv,2005-11-16,2026-06-29,5184,original
+us,Insurance,IGIC,International General Insurance Holdings Ltd.,Financial Services,Insurance - Property & Casualty,us/IGIC.csv,2018-04-10,2026-06-29,2066,audit
+us,Bank,INDB,Independent Bank Corp.,Financial Services,Banks - Regional,us/INDB.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,ISTR,Investar Holding Corporation,Financial Services,Banks - Regional,us/ISTR.csv,2014-07-01,2026-06-29,3016,audit
+us,Other Financial,IVZ,Invesco Ltd.,Financial Services,Asset Management,us/IVZ.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,JHG,Janus Henderson Group plc,Financial Services,Asset Management,us/JHG.csv,2017-05-30,2026-06-29,2283,original
+us,Non-Financial,JKHY,"Jack Henry & Associates, Inc.",Technology,Information Technology Services,us/JKHY.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,JPM,JPMorgan Chase & Co.,Financial Services,Banks - Diversified,us/JPM.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,JRVR,"James River Group Holdings, Inc.",Financial Services,Insurance - Property & Casualty,us/JRVR.csv,2014-12-12,2026-06-29,2901,audit
+us,Bank,KEY,KeyCorp,Financial Services,Banks - Regional,us/KEY.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,KKR,KKR & Co. Inc.,Financial Services,Asset Management,us/KKR.csv,2010-07-15,2026-06-29,4013,original
+us,Insurance,KMPR,Kemper Corporation,Financial Services,Insurance - Property & Casualty,us/KMPR.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,KNSL,"Kinsale Capital Group, Inc.",Financial Services,Insurance - Property & Casualty,us/KNSL.csv,2016-07-28,2026-06-29,2493,audit
+us,Bank,KRNY,Kearny Financial Corp.,Financial Services,Banks - Regional,us/KRNY.csv,2005-02-24,2026-06-29,5369,audit
+us,Other Financial,LAZ,"Lazard, Inc.",Financial Services,Capital Markets,us/LAZ.csv,2005-05-05,2026-06-29,5320,original
+us,Bank,LKFN,Lakeland Financial Corporation,Financial Services,Banks - Regional,us/LKFN.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,LMND,"Lemonade, Inc.",Financial Services,Insurance - Property & Casualty,us/LMND.csv,2020-07-02,2026-06-29,1504,audit
+us,Insurance,LNC,Lincoln National Corporation,Financial Services,Insurance - Life,us/LNC.csv,2000-01-03,2026-06-29,6661,recovered
+us,Other Financial,MA,Mastercard Incorporated,Financial Services,Credit Services,us/MA.csv,2006-05-25,2026-06-29,5054,original
+us,Bank,MBIN,Merchants Bancorp,Financial Services,Banks - Regional,us/MBIN.csv,2017-10-27,2026-06-29,2177,audit
+us,Other Financial,MC,Moelis & Company,Financial Services,Capital Markets,us/MC.csv,2014-04-16,2026-06-29,3068,original
+us,Insurance,MCY,Mercury General Corporation,Financial Services,Insurance - Property & Casualty,us/MCY.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,MET,"MetLife, Inc.",Financial Services,Insurance - Life,us/MET.csv,2000-04-05,2026-06-29,6596,original
+us,Insurance,MKL,Markel Group Inc.,Financial Services,Insurance - Property & Casualty,us/MKL.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,MKTX,MarketAxess Holdings Inc.,Financial Services,Capital Markets,us/MKTX.csv,2004-11-05,2026-06-29,5444,original
+us,Other Financial,MS,Morgan Stanley,Financial Services,Capital Markets,us/MS.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,MTB,M&T Bank Corporation,Financial Services,Banks - Regional,us/MTB.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,MTG,MGIC Investment Corporation,Financial Services,Insurance - Specialty,us/MTG.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,NBHC,National Bank Holdings Corporation,Financial Services,Banks - Regional,us/NBHC.csv,2012-09-20,2026-06-29,3461,audit
+us,Bank,NBTB,NBT Bancorp Inc.,Financial Services,Banks - Regional,us/NBTB.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,NDAQ,"Nasdaq, Inc.",Financial Services,Financial Data & Stock Exchanges,us/NDAQ.csv,2002-07-01,2026-06-29,6037,original
+us,Bank,NFBK,"Northfield Bancorp, Inc.",Financial Services,Banks - Regional,us/NFBK.csv,2007-11-08,2026-06-29,4687,audit
+us,Insurance,NMIH,"NMI Holdings, Inc.",Financial Services,Insurance - Specialty,us/NMIH.csv,2013-11-08,2026-06-29,3176,audit
+us,Insurance,NODK,"NI Holdings, Inc.",Financial Services,Insurance - Property & Casualty,us/NODK.csv,2017-03-16,2026-06-29,2334,audit
+us,Bank,NWBI,"Northwest Bancshares, Inc.",Financial Services,Banks - Regional,us/NWBI.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,OCFC,OceanFirst Financial Corp.,Financial Services,Banks - Regional,us/OCFC.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,OFG,OFG Bancorp,Financial Services,Banks - Regional,us/OFG.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,ONB,Old National Bancorp,Financial Services,Banks - Regional,us/ONB.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,ORI,Old Republic International Corporation,Financial Services,Insurance - Property & Casualty,us/ORI.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,OWL,Blue Owl Capital Inc.,Financial Services,Asset Management,us/OWL.csv,2020-12-14,2026-06-29,1390,original
+us,Bank,OZK,Bank OZK,Financial Services,Banks - Regional,us/OZK.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,PB,"Prosperity Bancshares, Inc.",Financial Services,Banks - Regional,us/PB.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,PFBC,Preferred Bank,Financial Services,Banks - Regional,us/PFBC.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,PFG,"Principal Financial Group, Inc.",Financial Services,Insurance - Life,us/PFG.csv,2001-10-23,2026-06-29,6209,audit
+us,Bank,PGC,Peapack-Gladstone Financial Corporation,Financial Services,Banks - Regional,us/PGC.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,PGR,The Progressive Corporation,Financial Services,Insurance - Property & Casualty,us/PGR.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,PJT,PJT Partners Inc.,Financial Services,Capital Markets,us/PJT.csv,2015-09-22,2026-06-29,2707,original
+us,Insurance,PLMR,"Palomar Holdings, Inc.",Financial Services,Insurance - Property & Casualty,us/PLMR.csv,2019-04-17,2026-06-29,1809,audit
+us,Bank,PNC,"The PNC Financial Services Group, Inc.",Financial Services,Banks - Regional,us/PNC.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,PNFP,"Pinnacle Financial Partners, Inc.",Financial Services,Banks - Regional,us/PNFP.csv,2000-08-22,2026-06-29,6500,audit
+us,Insurance,PRA,ProAssurance Corporation,Financial Services,Insurance - Property & Casualty,us/PRA.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,PRI,"Primerica, Inc.",Financial Services,Insurance - Life,us/PRI.csv,2010-04-01,2026-06-29,4085,audit
+us,Insurance,PRU,"Prudential Financial, Inc.",Financial Services,Insurance - Life,us/PRU.csv,2001-12-13,2026-06-29,6173,recovered
+us,Other Financial,PYPL,"PayPal Holdings, Inc.",Financial Services,Credit Services,us/PYPL.csv,2015-07-06,2026-06-29,2762,original
+us,Bank,QCRH,"QCR Holdings, Inc.",Financial Services,Banks - Regional,us/QCRH.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,RBCAA,"Republic Bancorp, Inc.",Financial Services,Banks - Regional,us/RBCAA.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,RDN,Radian Group Inc.,Financial Services,Insurance - Specialty,us/RDN.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,RF,Regions Financial Corporation,Financial Services,Banks - Regional,us/RF.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,RGA,"Reinsurance Group of America, Incorporated",Financial Services,Insurance - Reinsurance,us/RGA.csv,2008-09-12,2026-06-29,4475,original
+us,Other Financial,RJF,"Raymond James Financial, Inc.",Financial Services,Asset Management,us/RJF.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,RLI,RLI Corp.,Financial Services,Insurance - Property & Casualty,us/RLI.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,RNR,RenaissanceRe Holdings Ltd.,Financial Services,Insurance - Reinsurance,us/RNR.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,RYAN,"Ryan Specialty Holdings, Inc.",Financial Services,Insurance Brokers,us/RYAN.csv,2021-07-22,2026-06-29,1239,audit
+us,Insurance,SAFT,"Safety Insurance Group, Inc.",Financial Services,Insurance - Property & Casualty,us/SAFT.csv,2002-11-22,2026-06-29,5935,audit
+us,Bank,SBCF,Seacoast Banking Corporation of Florida,Financial Services,Banks - Regional,us/SBCF.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,SCHW,The Charles Schwab Corporation,Financial Services,Capital Markets,us/SCHW.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,SF,Stifel Financial Corp.,Financial Services,Capital Markets,us/SF.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,SFBS,"ServisFirst Bancshares, Inc.",Financial Services,Banks - Regional,us/SFBS.csv,2014-05-14,2026-06-29,3049,audit
+us,Bank,SFNC,Simmons First National Corporation,Financial Services,Banks - Regional,us/SFNC.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,SIGI,"Selective Insurance Group, Inc.",Financial Services,Insurance - Property & Casualty,us/SIGI.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,SKWD,"Skyward Specialty Insurance Group, Inc.",Financial Services,Insurance - Property & Casualty,us/SKWD.csv,2023-01-13,2026-06-29,866,audit
+us,Bank,SMBC,"Southern Missouri Bancorp, Inc.",Financial Services,Banks - Regional,us/SMBC.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,SOFI,"SoFi Technologies, Inc.",Financial Services,Credit Services,us/SOFI.csv,2021-01-04,2026-06-29,1377,original
+us,Insurance,SPNT,SiriusPoint Ltd.,Financial Services,Insurance - Reinsurance,us/SPNT.csv,2013-08-15,2026-06-29,3236,audit
+us,Bank,SRCE,1st Source Corporation,Financial Services,Banks - Regional,us/SRCE.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,SSB,SouthState Bank Corporation,Financial Services,Banks - Regional,us/SSB.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,STBA,"S&T Bancorp, Inc.",Financial Services,Banks - Regional,us/STBA.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,STC,Stewart Information Services Corporation,Financial Services,Insurance - Specialty,us/STC.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,STEP,StepStone Group Inc.,Financial Services,Asset Management,us/STEP.csv,2020-09-16,2026-06-29,1452,original
+us,Other Financial,STT,State Street Corporation,Financial Services,Asset Management,us/STT.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,SYBT,"Stock Yards Bancorp, Inc.",Financial Services,Banks - Regional,us/SYBT.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,SYF,Synchrony Financial,Financial Services,Credit Services,us/SYF.csv,2014-07-31,2026-06-29,2995,original
+us,Bank,TBBK,"The Bancorp, Inc.",Financial Services,Banks - Regional,us/TBBK.csv,2004-02-03,2026-06-29,5636,audit
+us,Bank,TCBI,"Texas Capital Bancshares, Inc.",Financial Services,Banks - Regional,us/TCBI.csv,2003-08-13,2026-06-29,5755,audit
+us,Bank,TCBK,TriCo Bancshares,Financial Services,Banks - Regional,us/TCBK.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,TFC,Truist Financial Corporation,Financial Services,Banks - Regional,us/TFC.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,TFIN,"Triumph Financial, Inc.",Financial Services,Banks - Regional,us/TFIN.csv,2014-11-07,2026-06-29,2925,audit
+us,Bank,THFF,First Financial Corporation,Financial Services,Banks - Regional,us/THFF.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,THG,"The Hanover Insurance Group, Inc.",Financial Services,Insurance - Property & Casualty,us/THG.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,TOWN,TowneBank,Financial Services,Banks - Regional,us/TOWN.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,TPG,TPG Inc.,Financial Services,Asset Management,us/TPG.csv,2022-01-13,2026-06-29,1117,original
+us,Bank,TRMK,Trustmark Corporation,Financial Services,Banks - Regional,us/TRMK.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,TROW,"T. Rowe Price Group, Inc.",Financial Services,Asset Management,us/TROW.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,TRUP,"Trupanion, Inc.",Financial Services,Insurance - Property & Casualty,us/TRUP.csv,2014-07-18,2026-06-29,3004,audit
+us,Insurance,TRV,"The Travelers Companies, Inc.",Financial Services,Insurance - Property & Casualty,us/TRV.csv,2000-01-03,2026-06-29,6661,original
+us,Other Financial,TW,Tradeweb Markets Inc.,Financial Services,Capital Markets,us/TW.csv,2019-04-04,2026-06-29,1818,original
+us,Bank,UBSI,"United Bankshares, Inc.",Financial Services,Banks - Regional,us/UBSI.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,UFCS,"United Fire Group, Inc.",Financial Services,Insurance - Property & Casualty,us/UFCS.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,UMBF,UMB Financial Corporation,Financial Services,Banks - Regional,us/UMBF.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,UNM,Unum Group,Financial Services,Insurance - Life,us/UNM.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,USB,U.S. Bancorp,Financial Services,Banks - Regional,us/USB.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,UVSP,Univest Financial Corporation,Financial Services,Banks - Regional,us/UVSP.csv,2000-01-03,2026-06-29,6661,audit
+us,Other Financial,V,Visa Inc.,Financial Services,Credit Services,us/V.csv,2008-03-19,2026-06-29,4598,original
+us,Bank,VLY,Valley National Bancorp,Financial Services,Banks - Regional,us/VLY.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,VOYA,"Voya Financial, Inc.",Financial Services,Insurance - Life,us/VOYA.csv,2013-05-02,2026-06-29,3309,audit
+us,Other Financial,VRTS,"Virtus Investment Partners, Inc.",Financial Services,Asset Management,us/VRTS.csv,2009-01-02,2026-06-29,4398,original
+us,Bank,WABC,Westamerica Bancorporation,Financial Services,Banks - Regional,us/WABC.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,WAFD,"WaFd, Inc.",Financial Services,Banks - Regional,us/WAFD.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,WAL,Western Alliance Bancorporation,Financial Services,Banks - Regional,us/WAL.csv,2005-07-01,2026-06-29,5280,audit
+us,Bank,WASH,"Washington Trust Bancorp, Inc.",Financial Services,Banks - Regional,us/WASH.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,WBS,Webster Financial Corporation,Financial Services,Banks - Regional,us/WBS.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,WFC,Wells Fargo & Company,Financial Services,Banks - Diversified,us/WFC.csv,2000-01-03,2026-06-29,6661,original
+us,Insurance,WRB,W. R. Berkley Corporation,Financial Services,Insurance - Property & Casualty,us/WRB.csv,2000-01-03,2026-06-29,6661,original
+us,Bank,WSBC,"WesBanco, Inc.",Financial Services,Banks - Regional,us/WSBC.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,WSFS,WSFS Financial Corporation,Financial Services,Banks - Regional,us/WSFS.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,WTBA,"West Bancorporation, Inc.",Financial Services,Banks - Regional,us/WTBA.csv,2000-01-03,2026-06-29,6661,audit
+us,Bank,WTFC,Wintrust Financial Corporation,Financial Services,Banks - Regional,us/WTFC.csv,2000-01-03,2026-06-29,6661,audit
+us,Insurance,WTW,Willis Towers Watson Public Limited Company,Financial Services,Insurance Brokers,us/WTW.csv,2001-06-12,2026-06-29,6298,audit
+us,Non-Financial,XYZ,"Block, Inc.",Technology,Software - Infrastructure,us/SQ.csv,2015-11-19,2026-06-29,2665,recovered
+us,Bank,ZION,"Zions Bancorporation, National Association",Financial Services,Banks - Regional,us/ZION.csv,2000-01-03,2026-06-29,6661,original

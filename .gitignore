@@ -1,0 +1,26 @@
+# Build/intermediate scripts
+build_*.py
+download_*.py
+retry_*.py
+audit_*.py
+_download_*.py
+_audit_*.py
+fetch_company_info.py
+
+# Intermediate audit/log files
+_audit_*.csv
+_audit_*.txt
+_audit_*.py
+_retry_results.csv
+_master_summary.csv
+_instrument_reference*.csv
+_failures.csv
+
+# Country-level summaries (duplicated in FINAL table)
+*/_summary.csv
+
+# Cache files
+*.json
+
+# Backups
+*_backup.csv
